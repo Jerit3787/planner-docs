@@ -52,7 +52,7 @@ nav:
       - Overview: features/index.md
       - Dashboard: features/dashboard.md
       - Planner: features/schedule.md
-      - Agenda, events and holidays: features/calendar.md
+      - To do, events and holidays: features/calendar.md
       - Import from your university: features/university-import.md
       - Tasks: features/homework.md
       - Study topics: features/study.md

@@ -31,7 +31,8 @@ synced across your phone, tablet, computer and the web.
 | Know how many more classes I can miss | [Attendance](features/attendance.md) |
 | Study in focused blocks | [Focus sessions](features/pomodoro.md) |
 | Get reminded before class and about deadlines | [Reminders](features/notifications.md) |
-| Mark a public holiday or add an event | [Agenda, events and holidays](features/calendar.md) |
+| See everything I still have to do | [To do](features/calendar.md#to-do) |
+| Mark a public holiday or add an event | [To do, events and holidays](features/calendar.md) |
 | Keep a copy of everything, or move to a new device | [Export and import](data/export-import.md) |
 
 ## Where it runs

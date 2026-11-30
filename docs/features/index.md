@@ -8,7 +8,7 @@ subject, so the app can show them together and work out your grades.
 |---|---|---|
 | Dashboard | Today's classes, what's due, attendance warnings, GPA, focus time and trends | [Dashboard](dashboard.md) |
 | Planner | Your timetable and calendar by day, week or month; add, cancel or move classes | [Planner](schedule.md) |
-| Agenda, events and holidays | Everything due in one list; one-off events; days with no classes | [Agenda, events and holidays](calendar.md) |
+| To do, events and holidays | Everything due in one list; one-off events; days with no classes | [To do, events and holidays](calendar.md) |
 | University import | Bring subjects, classes and results in from your student portal | [Import from your university](university-import.md) |
 | Tasks | Assignments with a due date and progress | [Tasks](homework.md) |
 | Study topics | Revision progress per topic, linked to the tests they're for | [Study topics](study.md) |

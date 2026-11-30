@@ -8,7 +8,7 @@ afterwards, your score.
 
 ## Add a quiz or test
 
-1. Open **Quizzes** (under **Coursework** on a phone) and tap **+**, or press ⌥⌘Q (Ctrl+Alt+Q).
+1. Open **Quizzes** (a tab under **Coursework** on a phone) and tap **+**, or press ⌥⌘Q (Ctrl+Alt+Q).
 2. Leave **Quiz or test** selected. Enter a **Title**, such as "Quiz 3: Trees", and choose the
    **Subject**.
 3. Set the **Date**, and a start and end time if you know them. Pick a start time and the end is
@@ -24,6 +24,13 @@ feed the Dashboard's **Test score trend** and, if you give the subject
 !!! tip "No need to close it yourself"
     Once a quiz's date has passed, it shows as completed, with or without a score. Add the score
     whenever it comes back.
+
+## The list
+
+Quizzes are grouped by date: **Overdue**, **Today**, **Tomorrow**, **This week**, **Next week**,
+**Later** and **No date**, with past and finished ones under **Completed**. Tap the filter button at
+the top of the list to show only one **Subject** (shared with To do, Tasks and Study), or to
+**Sort by** **Date**, **Subject** or **Type**, which puts **Final Exam** above every other **Test**.
 
 ## Add a final exam
 

@@ -9,7 +9,7 @@ belongs to a subject, can have a due date, and has a progress bar you move as yo
 
 ## Add a task
 
-1. Open **Tasks** (under **Coursework** on a phone) and tap **+**. You can also add one from the **+**
+1. Open **Tasks** (a tab under **Coursework** on a phone) and tap **+**. You can also add one from the **+**
    on the Planner or Dashboard, or press ⌘N (Ctrl+N).
 2. Enter a **Title** and choose the **Subject**.
 3. Set **Due** if it has a deadline. Leave it at **No due date** for work without one.
@@ -19,9 +19,19 @@ belongs to a subject, can have a due date, and has a progress bar you move as yo
 
 ## The list
 
-Tasks are listed with the soonest due first. Each row shows its subject and how long you have left,
-such as **Today**, **Tomorrow**, **In 3 days** or **1 day overdue**. Finished tasks are struck
-through with a green tick at the bottom.
+Tasks are grouped by when they're due: **Overdue**, **Today**, **Tomorrow**, **This week**,
+**Next week**, **Later** and **No date**, with finished ones under **Completed** at the bottom. Each
+row shows its subject and how long you have left, such as **Today**, **Tomorrow**, **In 3 days** or
+**1 day overdue**. Finished tasks are struck through with a green tick.
+
+## Filter and sort
+
+Tap the filter button at the top of the list to:
+
+- show only one **Subject**. The same subject filter applies to **To do**, **Tasks**, **Study** and
+  **Quizzes**, so you can focus on one subject everywhere at once. A chip with the subject's name
+  shows at the top of the list; tap it to see every subject again. Changing semester clears it.
+- **Sort by** **Due date** (the groups above) or **Subject**, which groups tasks by subject, A to Z.
 
 On a tablet in landscape or a large window, the selected task opens beside the list.
 
@@ -32,7 +42,7 @@ On a tablet in landscape or a large window, the selected task opens beside the l
 Open a task and drag its **Progress** slider as you go, in steps of 5%. At 100% the task is
 **Completed**. **Mark done** jumps straight there.
 
-Until a task is done, it stays in **Due soon** on the Dashboard and in the [Agenda](calendar.md).
+Until a task is done, it stays in **Due soon** on the Dashboard and in [To do](calendar.md#to-do).
 
 ## Work on it
 

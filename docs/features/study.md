@@ -7,7 +7,7 @@ you are for each test. Tasks are for work you hand in; topics are for what you n
 
 ## Add a topic
 
-1. Open **Study** (under **Coursework** on a phone) and tap **+**, or press ⌥⌘S (Ctrl+Alt+S).
+1. Open **Study** (a tab under **Coursework** on a phone) and tap **+**, or press ⌥⌘S (Ctrl+Alt+S).
 2. Enter the **Topic** and choose the **Subject**.
 3. **Topic number** keeps topics in the order you'll study them, such as the lecture or chapter
    number.
@@ -19,6 +19,11 @@ you are for each test. Tasks are for work you hand in; topics are for what you n
 Topics are grouped by subject. Each row shows its topic number, a progress bar, and a chip for every
 test it's linked to, such as **Midterm test** or **Final Exam**. Finished topics are struck through
 with a green tick.
+
+Tap the filter button at the top of the list to show only one **Subject** (shared with To do, Tasks
+and Quizzes), or to **Sort by** something other than subject: **Progress** (least done first),
+**Topic #**, or **Due date** (topics without a revise-by date last). These show one list without
+subject headings.
 
 Open a topic and drag its progress as you revise. At 100% it's done.
 

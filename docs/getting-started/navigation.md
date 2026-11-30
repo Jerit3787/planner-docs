@@ -7,7 +7,7 @@ the screens are the same everywhere:
 |---|---|
 | **Dashboard** | Today's classes, what's due, attendance warnings and your study summaries |
 | **Planner** | Your timetable and calendar by day, week or month |
-| **Agenda** | Everything due, overdue first, in one list |
+| **To do** | Everything due, overdue first, in one list |
 | **Tasks** | Assignments and other work with a due date |
 | **Study** | Revision topics, grouped by subject |
 | **Quizzes** | Quizzes, tests and final exams |
@@ -18,13 +18,16 @@ the screens are the same everywhere:
 ## On a phone
 
 The bar at the bottom has four buttons: **Dashboard**, **Planner**, **Coursework** and
-**Settings**. **Planner** and **Coursework** hold more than one screen. Tap one to choose:
+**Academics**.
 
-- **Planner** → Planner or Agenda;
-- **Coursework** → Tasks, Study, Quizzes, Subjects or Academics.
+- **Planner** is your calendar and timetable.
+- **Coursework** has a row of tabs along the top: **To do**, **Tasks**, **Study**, **Quizzes** and
+  **Subjects**. Tap a tab, or swipe left and right, to move between them. Each tab keeps its place
+  while you're away.
+- **Settings** is the gear at the top right of the Dashboard.
 
-![Tapping Planner offers Planner and Agenda](../img/phone-nav-planner-group.png){ width="260" }
-![Tapping Coursework offers Tasks, Study, Quizzes, Subjects and Academics](../img/phone-nav-coursework-group.png){ width="260" }
+Tap the button you're already on to go back to the top of the list, or, on Planner, back to today.
+**Back** takes you to the Dashboard, and from there leaves the app.
 
 Tap **+** at the top of a screen to add something, and tap a row to open its details.
 
@@ -36,7 +39,7 @@ in a rail down the left side.
 ![An iPad in portrait: a rail down the left with every screen, and the Dashboard beside it](../img/ipad-dashboard.png){ width="420" }
 
 On wider screens, such as an iPad in landscape or a large desktop window, the rail opens out into a
-labelled sidebar in three groups: **Today** (Dashboard, Planner, Agenda), **Coursework** (Tasks,
+labelled sidebar in three groups: **Today** (Dashboard, Planner), **Coursework** (To do, Tasks,
 Study, Quizzes) and **School** (Subjects, Academics).
 
 Lists also show the selected item beside them, so you can go down a list without opening and closing

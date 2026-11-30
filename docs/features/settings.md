@@ -1,7 +1,8 @@
 # Settings
 
-Settings is a list of pages. On a phone, tap a row to open it. On a tablet in landscape or a large
-window, the page opens beside the list.
+Settings is a list of pages. On a phone, open it from the gear at the top right of the
+[Dashboard](dashboard.md); on wider screens it's at the bottom of the sidebar. Tap a row to open it.
+On a tablet in landscape or a large window, the page opens beside the list.
 
 ![Settings: Appearance, Reminders, Google Calendar, Your university, Class and exam lengths, Attendance…](../img/phone-settings.png){ width="240" }
 ![…then Password & email, Account, Your data, Privacy and About](../img/phone-settings-more.png){ width="240" }

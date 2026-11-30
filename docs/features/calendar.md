@@ -1,25 +1,25 @@
-# Agenda, events and holidays
+# To do, events and holidays
 
-## Agenda
+## To do
 
-The **Agenda** lists everything that's due, across all your subjects, in three groups: **Overdue**,
-**Due soon** and **Later**. It's the quickest way to answer "what do I still have to do?". Find it
-under **Planner** on a phone, or in the sidebar on wider screens.
+**To do** lists everything that's due, across all your subjects, in three groups: **Overdue**,
+**Due soon** and **Later**. It's the quickest way to answer "what do I still have to do?". It's the
+first tab under **Coursework** on a phone, and in the sidebar on wider screens. (It used to be called
+the Agenda.)
 
-![The Agenda: filters for Tasks, Tests and Study, then Overdue and Due soon](../img/phone-agenda.png){ width="260" }
-
-- The **Tasks**, **Tests** and **Study** buttons at the top show or hide each kind.
+- Tap the filter button at the top to show only one subject. The filter is shared with Tasks, Study
+  and Quizzes.
 - Each row shows its subject and how long is left, such as **Tomorrow** or **In 3 days**; overdue
   work shows how late it is in red.
 - Tap a row to open it. Finished work drops off the list.
-- With nothing left, the Agenda says **Nothing outstanding**.
+- With nothing left, To do says **Nothing outstanding**.
 
 ## Events
 
 An event is anything with a date that isn't a class or coursework: a careers fair, a club meeting,
 a hackathon weekend.
 
-1. Tap **+** on the Planner, Dashboard or Agenda and choose **Add event**.
+1. Tap **+** on the Planner, Dashboard or To do and choose **Add event**.
 2. Enter a **Title** and the **Starts** and **Ends** dates. An event can span several days.
 3. Add **Notes** if you like. Notes support Markdown, so you can use lists, bold text and links.
 4. Choose **Save**.
