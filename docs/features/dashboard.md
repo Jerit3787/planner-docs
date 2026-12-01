@@ -4,7 +4,7 @@ The **Dashboard** is the first screen you see. It answers "what's on today, and 
 your current semester, and gathers the numbers you'd otherwise look up across several screens.
 
 ![The Dashboard on iPhone: stats, an attendance warning, today's classes and what's due](../img/phone-dashboard.png){ width="260" }
-![Further down: the test score trend and focus suggestions](../img/phone-dashboard-trends.png){ width="260" }
+![Further down: the quiz score trend and focus suggestions](../img/phone-dashboard-trends.png){ width="260" }
 
 The gear at the top right opens [Settings](settings.md).
 
@@ -18,9 +18,9 @@ From the top, in their usual order:
 | **Attendance warnings** | Subjects close to the warning or barring line, worst first. Only appears when one is. See [Attendance](attendance.md) |
 | **Not marked yet** | The last week's classes waiting for a mark, when you mark attendance with **Ask** |
 | **Today's classes** | Today's classes with their times and rooms. Cancelled and moved classes are already accounted for |
-| **Due soon** | Tasks and tests coming up, with how long you have left |
+| **Due soon** | Tasks, quizzes and topics coming up, with how long you have left |
 | **Focus time by subject** | Where your focus time went, this **Week** or this **Semester** |
-| **Test score trend** | Your quiz and test scores over time |
+| **Quiz score trend** | Your quiz scores over time |
 | **Focus suggestions** | Study topics to revise next: those linked to the nearest tests and furthest from done come first |
 | **Quote of the day** | Something to read before you start |
 
@@ -30,7 +30,7 @@ having one yet doesn't break it.
 !!! tip "Nothing on the Dashboard?"
     The Dashboard needs a semester. With none, it shows **No semester yet** and an
     **Add a semester** button. Cards fill in as you use the app: the test trend, for example,
-    says **No graded tests yet.** until a test has a score.
+    says **No graded quizzes yet.** until a quiz has a score.
 
 ## Add from the Dashboard
 

@@ -18,7 +18,7 @@ afterwards, your score.
 5. Choose **Save**.
 
 Once it's graded, open it, choose **Edit**, and enter the **Score** and what it's **Out of**. Scores
-feed the Dashboard's **Test score trend** and, if you give the subject
+feed the Dashboard's **Quiz score trend** and, if you give the subject
 [marks categories](academics.md#marks-and-grades), its grade.
 
 !!! tip "No need to close it yourself"
@@ -30,7 +30,7 @@ feed the Dashboard's **Test score trend** and, if you give the subject
 Quizzes are grouped by date: **Today**, **Tomorrow**, **This week**, **Next week**, **Later** and
 **No date**. A quiz can't be overdue: once its day has passed it moves to **Completed**. Tap the filter button at
 the top of the list to show only one **Subject** (shared with To do, Tasks and Study), or to
-**Sort by** **Date**, **Subject** or **Type**, which puts **Final Exam** above every other **Test**.
+**Sort by** **Date**, **Subject** or **Type**, which puts **Final Exam** above every other **Quiz**.
 
 ## Add a final exam
 
