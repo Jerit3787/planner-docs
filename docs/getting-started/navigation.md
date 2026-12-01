@@ -26,6 +26,8 @@ The bar at the bottom has four buttons: **Dashboard**, **Planner**, **Coursework
   while you're away.
 - **Settings** is the gear at the top right of the Dashboard.
 
+![Coursework on a phone: the To do, Tasks, Study, Quizzes and Subjects tabs along the top, and the four buttons along the bottom](../img/phone-todo.png){ width="260" }
+
 Tap the button you're already on to go back to the top of the list, or, on Planner, back to today.
 **Back** takes you to the Dashboard, and from there leaves the app.
 

@@ -13,7 +13,7 @@ import json
 import sys
 from datetime import date, timedelta
 
-TODAY = date(2026, 11, 24)  # a Tuesday, in teaching week 8
+TODAY = date(2026, 12, 1)  # a Tuesday, in teaching week 9
 
 
 def iso(d):
@@ -69,9 +69,9 @@ add('semester', {
     'calendar_key': '', 'calendar_revision': 0,
 })
 for n, (kind, start, end, label, runs, counts) in enumerate([
-    ('lectures', '2026-10-05', '2026-11-27', '', 1, 1),
-    ('break', '2026-11-30', '2026-12-06', '', 0, 0),
-    ('lectures', '2026-12-07', '2027-01-15', '', 1, 1),
+    ('lectures', '2026-10-05', '2026-12-04', '', 1, 1),
+    ('break', '2026-12-07', '2026-12-13', '', 0, 0),
+    ('lectures', '2026-12-14', '2027-01-15', '', 1, 1),
     ('revision', '2027-01-18', '2027-01-22', '', 0, 0),
     ('exam', '2027-01-25', '2027-02-12', '', 0, 0),
 ]):

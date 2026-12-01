@@ -12,7 +12,7 @@ Pomodoro** on a test). The timer starts straight away on it.
 **On a list of things:** tap the timer button at the top of **Tasks**, **Study** or **Quizzes**, or
 press ⇧⌘F (Ctrl+Shift+F). Then three short steps:
 
-![What to work on: a list of tasks, tests and topics to tick](../img/phone-focus-plan.png){ width="200" }
+![What to work on: a list of tasks, quizzes and topics to tick](../img/phone-focus-plan.png){ width="200" }
 ![Session settings: number of sessions, session length, short and long breaks](../img/phone-focus-settings.png){ width="200" }
 ![Ready to start: the session laid out as a bar, with the total time and breaks](../img/phone-focus-ready.png){ width="200" }
 
@@ -29,9 +29,9 @@ press ⇧⌘F (Ctrl+Shift+F). Then three short steps:
 The timer shows as a bar above the tabs, so you can keep using the app. Tap it to open the full
 timer.
 
-![The running timer as a bar above the tabs](../img/phone-focus-running.png){ width="200" }
+![The running timer as a bar above the buttons at the bottom](../img/phone-focus-running.png){ width="200" }
 ![The full timer: the countdown, one dot per session, and what you're focusing on](../img/phone-focus-timer.png){ width="200" }
-![On the Lock Screen: Focus 2 of 3, the item, a countdown, and the whole session as a bar of blocks](../img/phone-focus-lockscreen.jpg){ width="200" }
+![On the Lock Screen: Focus 1 of 4, the item, a countdown, and the whole session as a bar of blocks](../img/phone-focus-lockscreen.jpg){ width="200" }
 
 The full timer has three buttons:
 

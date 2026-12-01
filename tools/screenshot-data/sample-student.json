@@ -1,7 +1,7 @@
 {
   "format": "planner-backup",
   "version": 1,
-  "exportedAt": "2026-11-24T08:00:00Z",
+  "exportedAt": "2026-12-01T08:00:00Z",
   "tables": {
     "grading_scale": [
       {
@@ -57,7 +57,7 @@
         "semester_id": "sample-semester-1",
         "type": "lectures",
         "start_date": "2026-10-05",
-        "end_date": "2026-11-27",
+        "end_date": "2026-12-04",
         "label": "",
         "classes_run": 1,
         "counts_as_week": 1,
@@ -68,8 +68,8 @@
         "id": "sample-period-2",
         "semester_id": "sample-semester-1",
         "type": "break",
-        "start_date": "2026-11-30",
-        "end_date": "2026-12-06",
+        "start_date": "2026-12-07",
+        "end_date": "2026-12-13",
         "label": "",
         "classes_run": 0,
         "counts_as_week": 0,
@@ -80,7 +80,7 @@
         "id": "sample-period-3",
         "semester_id": "sample-semester-1",
         "type": "lectures",
-        "start_date": "2026-12-07",
+        "start_date": "2026-12-14",
         "end_date": "2027-01-15",
         "label": "",
         "classes_run": 1,
@@ -307,7 +307,7 @@
         "start_week": 1,
         "end_week": null,
         "timezone": "",
-        "exceptions": "[{\"date\": \"2026-12-02\", \"type\": \"cancelled\"}]"
+        "exceptions": "[{\"date\": \"2026-12-09\", \"type\": \"cancelled\"}]"
       },
       {
         "uid": "guest",
@@ -376,7 +376,7 @@
         "class_id": "",
         "title": "Binary search tree assignment",
         "module": "Assignment 3",
-        "due_date": "27/11/2026",
+        "due_date": "04/12/2026",
         "start_time": "",
         "end_time": "",
         "time_mode": "endofday",
@@ -394,7 +394,7 @@
         "class_id": "",
         "title": "Normalisation worksheet",
         "module": "Lab 7",
-        "due_date": "24/11/2026",
+        "due_date": "01/12/2026",
         "start_time": "23:59",
         "end_time": "23:59",
         "time_mode": "custom",
@@ -412,7 +412,7 @@
         "class_id": "",
         "title": "Subnetting practice set",
         "module": "Lab 6",
-        "due_date": "25/11/2026",
+        "due_date": "02/12/2026",
         "start_time": "",
         "end_time": "",
         "time_mode": "endofday",
@@ -430,7 +430,7 @@
         "class_id": "",
         "title": "Graph theory problem set",
         "module": "Problem Set 4",
-        "due_date": "30/11/2026",
+        "due_date": "07/12/2026",
         "start_time": "",
         "end_time": "",
         "time_mode": "endofday",
@@ -448,7 +448,7 @@
         "class_id": "",
         "title": "Literature review draft",
         "module": "Essay 2",
-        "due_date": "03/12/2026",
+        "due_date": "10/12/2026",
         "start_time": "",
         "end_time": "",
         "time_mode": "endofday",
@@ -466,7 +466,7 @@
         "class_id": "",
         "title": "ER diagram for the project",
         "module": "Project",
-        "due_date": "23/11/2026",
+        "due_date": "30/11/2026",
         "start_time": "",
         "end_time": "",
         "time_mode": "endofday",
@@ -484,7 +484,7 @@
         "class_id": "",
         "title": "Sorting algorithms report",
         "module": "Assignment 2",
-        "due_date": "12/11/2026",
+        "due_date": "19/11/2026",
         "start_time": "",
         "end_time": "",
         "time_mode": "endofday",
@@ -492,7 +492,7 @@
         "progress": 100,
         "score": null,
         "max_score": null,
-        "complete_date": "11/11/2026"
+        "complete_date": "18/11/2026"
       },
       {
         "uid": "guest",
@@ -502,7 +502,7 @@
         "class_id": "",
         "title": "Proof by induction exercises",
         "module": "Problem Set 3",
-        "due_date": "16/11/2026",
+        "due_date": "23/11/2026",
         "start_time": "",
         "end_time": "",
         "time_mode": "endofday",
@@ -510,7 +510,7 @@
         "progress": 100,
         "score": null,
         "max_score": null,
-        "complete_date": "15/11/2026"
+        "complete_date": "22/11/2026"
       },
       {
         "uid": "guest",
@@ -520,7 +520,7 @@
         "class_id": "",
         "title": "Presentation outline",
         "module": "Presentation",
-        "due_date": "08/12/2026",
+        "due_date": "15/12/2026",
         "start_time": "",
         "end_time": "",
         "time_mode": "endofday",
@@ -629,7 +629,7 @@
         "subject_id": "CSC 2103",
         "class_id": "sample-class-dsa-lec",
         "title": "Quiz 3: Trees",
-        "date": "2026-11-30",
+        "date": "2026-12-07",
         "start_time": "09:00",
         "end_time": "09:30",
         "time_mode": "custom",
@@ -648,7 +648,7 @@
         "subject_id": "CSC 2205",
         "class_id": "sample-class-db-lab",
         "title": "SQL practical test",
-        "date": "2026-11-26",
+        "date": "2026-12-03",
         "start_time": "14:00",
         "end_time": "15:00",
         "time_mode": "custom",
@@ -667,7 +667,7 @@
         "subject_id": "CSC 2301",
         "class_id": "sample-class-net-lec",
         "title": "Midterm test",
-        "date": "2026-11-10",
+        "date": "2026-11-17",
         "start_time": "14:00",
         "end_time": "15:30",
         "time_mode": "custom",
@@ -686,7 +686,7 @@
         "subject_id": "CSC 2103",
         "class_id": "sample-class-dsa-lec",
         "title": "Quiz 2: Recursion",
-        "date": "2026-11-03",
+        "date": "2026-11-10",
         "start_time": "09:00",
         "end_time": "09:30",
         "time_mode": "custom",
@@ -780,7 +780,7 @@
         "uid": "guest",
         "id": "sample-event-1",
         "title": "Career Fair",
-        "date": "2026-11-26",
+        "date": "2026-12-03",
         "end_date": "",
         "kind": "event",
         "notes": "Main hall, 10:00-16:00"
@@ -807,8 +807,8 @@
         "uid": "guest",
         "id": "sample-event-4",
         "title": "Hackathon weekend",
-        "date": "2026-12-05",
-        "end_date": "2026-12-06",
+        "date": "2026-12-12",
+        "end_date": "2026-12-13",
         "kind": "event",
         "notes": "Team of four"
       }
@@ -816,26 +816,18 @@
     "attendance": [
       {
         "uid": "guest",
-        "id": "sample-class-dsa-lec_2026-11-09",
+        "id": "sample-class-dsa-lec_2026-11-16",
         "class_id": "sample-class-dsa-lec",
-        "date": "2026-11-09",
+        "date": "2026-11-16",
         "status": "absent",
         "note": "Doctor appointment"
       },
       {
         "uid": "guest",
-        "id": "sample-class-db-lec_2026-11-17",
+        "id": "sample-class-db-lec_2026-11-24",
         "class_id": "sample-class-db-lec",
-        "date": "2026-11-17",
+        "date": "2026-11-24",
         "status": "late",
-        "note": ""
-      },
-      {
-        "uid": "guest",
-        "id": "sample-class-net-lec_2026-11-03",
-        "class_id": "sample-class-net-lec",
-        "date": "2026-11-03",
-        "status": "absent",
         "note": ""
       },
       {
@@ -844,29 +836,37 @@
         "class_id": "sample-class-net-lec",
         "date": "2026-11-10",
         "status": "absent",
+        "note": ""
+      },
+      {
+        "uid": "guest",
+        "id": "sample-class-net-lec_2026-11-17",
+        "class_id": "sample-class-net-lec",
+        "date": "2026-11-17",
+        "status": "absent",
         "note": "Train delayed"
       },
       {
         "uid": "guest",
-        "id": "sample-class-net-tut_2026-11-06",
+        "id": "sample-class-net-tut_2026-11-13",
         "class_id": "sample-class-net-tut",
-        "date": "2026-11-06",
+        "date": "2026-11-13",
         "status": "absent",
         "note": ""
       },
       {
         "uid": "guest",
-        "id": "sample-class-mth-tut_2026-11-12",
+        "id": "sample-class-mth-tut_2026-11-19",
         "class_id": "sample-class-mth-tut",
-        "date": "2026-11-12",
+        "date": "2026-11-19",
         "status": "excused",
         "note": "University sports event"
       },
       {
         "uid": "guest",
-        "id": "sample-class-dsa-lec_2026-11-23",
+        "id": "sample-class-dsa-lec_2026-11-30",
         "class_id": "sample-class-dsa-lec",
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "status": "present",
         "note": ""
       }
@@ -876,7 +876,7 @@
         "uid": "guest",
         "id": "sample-focus-1",
         "semester_id": "sample-semester-1",
-        "date": "2026-11-15",
+        "date": "2026-11-22",
         "focus_seconds": 1500,
         "per_subject": "{\"CSC 2103\": 1500}",
         "homework_ids": "[]"
@@ -885,7 +885,7 @@
         "uid": "guest",
         "id": "sample-focus-2",
         "semester_id": "sample-semester-1",
-        "date": "2026-11-16",
+        "date": "2026-11-23",
         "focus_seconds": 3000,
         "per_subject": "{\"MTH 2002\": 3000}",
         "homework_ids": "[]"
@@ -894,7 +894,7 @@
         "uid": "guest",
         "id": "sample-focus-3",
         "semester_id": "sample-semester-1",
-        "date": "2026-11-18",
+        "date": "2026-11-25",
         "focus_seconds": 1500,
         "per_subject": "{\"CSC 2205\": 1500}",
         "homework_ids": "[]"
@@ -903,7 +903,7 @@
         "uid": "guest",
         "id": "sample-focus-4",
         "semester_id": "sample-semester-1",
-        "date": "2026-11-19",
+        "date": "2026-11-26",
         "focus_seconds": 4500,
         "per_subject": "{\"CSC 2103\": 4500}",
         "homework_ids": "[]"
@@ -912,7 +912,7 @@
         "uid": "guest",
         "id": "sample-focus-5",
         "semester_id": "sample-semester-1",
-        "date": "2026-11-20",
+        "date": "2026-11-27",
         "focus_seconds": 1500,
         "per_subject": "{\"CSC 2301\": 1500}",
         "homework_ids": "[]"
@@ -921,7 +921,7 @@
         "uid": "guest",
         "id": "sample-focus-6",
         "semester_id": "sample-semester-1",
-        "date": "2026-11-21",
+        "date": "2026-11-28",
         "focus_seconds": 3000,
         "per_subject": "{\"ENG 2100\": 3000}",
         "homework_ids": "[]"
@@ -930,7 +930,7 @@
         "uid": "guest",
         "id": "sample-focus-7",
         "semester_id": "sample-semester-1",
-        "date": "2026-11-22",
+        "date": "2026-11-29",
         "focus_seconds": 3000,
         "per_subject": "{\"CSC 2103\": 3000}",
         "homework_ids": "[]"
@@ -939,7 +939,7 @@
         "uid": "guest",
         "id": "sample-focus-8",
         "semester_id": "sample-semester-1",
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "focus_seconds": 1500,
         "per_subject": "{\"CSC 2205\": 1500}",
         "homework_ids": "[]"
@@ -948,7 +948,7 @@
         "uid": "guest",
         "id": "sample-focus-9",
         "semester_id": "sample-semester-1",
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "focus_seconds": 1500,
         "per_subject": "{\"MTH 2002\": 1500}",
         "homework_ids": "[]"
@@ -957,7 +957,7 @@
         "uid": "guest",
         "id": "sample-focus-10",
         "semester_id": "sample-semester-1",
-        "date": "2026-11-24",
+        "date": "2026-12-01",
         "focus_seconds": 1500,
         "per_subject": "{\"CSC 2103\": 1500}",
         "homework_ids": "[]"

@@ -3,7 +3,7 @@
 Study topics break a subject into the chapters or topics you need to revise, so you can see how ready
 you are for each test. Tasks are for work you hand in; topics are for what you need to know.
 
-![Study: topics grouped by subject, each with its progress and the tests it's for](../img/phone-study.png){ width="260" }
+![Study: topics grouped by subject, each with its progress and the quizzes it's for](../img/phone-study.png){ width="260" }
 
 ## Add a topic
 

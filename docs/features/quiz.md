@@ -3,7 +3,7 @@
 Keep every quiz, test and final exam in one list, with its date, its seat, the topics it covers and,
 afterwards, your score.
 
-![Quizzes: scored quizzes with a green tick, upcoming tests, and final exams with their seats](../img/phone-quizzes.png){ width="260" }
+![Quizzes: this week's quizzes, then the final exams with their dates and seats](../img/phone-quizzes.png){ width="260" }
 ![A final exam's details: date, time, seat, notes and the related topics](../img/phone-final-exam-detail.png){ width="260" }
 
 ## Add a quiz or test

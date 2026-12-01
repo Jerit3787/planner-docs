@@ -48,11 +48,11 @@ Change `TODAY` in the script to move the whole semester around a different captu
 | Image | Used on |
 |---|---|
 | `phone-welcome`, `phone-setup-1`, `phone-setup-2`, `phone-no-semester` | First-run setup |
-| `phone-nav-planner-group`, `phone-nav-coursework-group`, `ipad-dashboard`, `ipad-tasks-detail` | Getting around |
+| `phone-todo`, `ipad-dashboard`, `ipad-tasks-detail` | Getting around |
 | `phone-dashboard`, `phone-dashboard-trends`, `phone-dashboard-dark`, `ipad-dashboard-wide` | Home, Dashboard |
 | `phone-planner-month`, `-week`, `-day`, `-add`, `-menu`, `phone-class-new`, `phone-class-detail`, `phone-class-cancel-date`, `phone-paste-timetable`, `ipad-planner-week-wide` | Planner |
-| `phone-agenda`, `phone-holiday-new` | Agenda, events and holidays |
-| `phone-tasks`, `phone-task-detail`, `phone-task-new` | Tasks |
+| `phone-todo`, `phone-holiday-new` | To do, events and holidays |
+| `phone-tasks`, `phone-task-detail`, `phone-task-new`, `phone-coursework-filter` | Tasks |
 | `phone-study` | Study topics |
 | `phone-quizzes`, `phone-final-exam-detail` | Quizzes and exams, Study topics |
 | `phone-subjects`, `phone-subject-detail`, `phone-subject-grades`, `phone-academics`, `phone-semester-detail`, `ipad-subject-grades` | Subjects and academics |

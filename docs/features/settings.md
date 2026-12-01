@@ -5,7 +5,7 @@ Settings is a list of pages. On a phone, open it from the gear at the top right 
 On a tablet in landscape or a large window, the page opens beside the list.
 
 ![Settings: Appearance, Reminders, Google Calendar, Your university, Default lengths, Attendance…](../img/phone-settings.png){ width="240" }
-![…then Password & email, Account, Your data, Privacy and About](../img/phone-settings-more.png){ width="240" }
+![…then Account, Your data, Privacy and About](../img/phone-settings-more.png){ width="240" }
 
 | Page | What it's for |
 |---|---|
@@ -78,7 +78,8 @@ login isn't available on the web. See [Import from your university](university-i
 
 ## Password & email
 
-Change the password or email address you sign in with.
+Change the password or email address you sign in with. It shows only when you're signed in;
+without an account there's no password to change.
 
 ## Account
 

@@ -14,6 +14,8 @@ the Agenda.)
 - Tap a row to open it. Finished work drops off the list.
 - With nothing left, To do says **Nothing outstanding**.
 
+![To do: overdue work in red, then everything due soon, each row with its subject and how long is left](../img/phone-todo.png){ width="260" }
+
 ## Events
 
 An event is anything with a date that isn't a class or coursework: a careers fair, a club meeting,

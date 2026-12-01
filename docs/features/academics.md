@@ -50,7 +50,7 @@ subject, from **Edit → Grades**:
 2. In each category, **Add mark** for each piece of work. Link a **Quiz** or **Task** to read its
    score from there, or choose **Custom** and type the **Score** and what it's **Out of**.
 
-![A subject's Grades tab: current standing 87%, estimated grade A, and each category's marks](../img/phone-subject-grades.png){ width="260" }
+![A subject's Grades tab: current standing 86%, estimated grade A, and each category's marks](../img/phone-subject-grades.png){ width="260" }
 
 The tab then shows your **Current standing**, a percentage of the marks given so far, and the
 **Est. grade** it would earn on your grading scale. Categories with nothing in them yet, such as a

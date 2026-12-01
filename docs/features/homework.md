@@ -33,6 +33,8 @@ Tap the filter button at the top of the list to:
   shows at the top of the list; tap it to see every subject again. Changing semester clears it.
 - **Sort by** **Due date** (the groups above) or **Subject**, which groups tasks by subject, A to Z.
 
+![Filter and sort: pick one subject or all of them, with a count beside each, and sort by due date or subject](../img/phone-coursework-filter.png){ width="260" }
+
 On a tablet in landscape or a large window, the selected task opens beside the list.
 
 ![Tasks on iPad: the list on the left and the selected task's details on the right](../img/ipad-tasks-detail.png)
