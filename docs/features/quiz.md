@@ -27,8 +27,8 @@ feed the Dashboard's **Test score trend** and, if you give the subject
 
 ## The list
 
-Quizzes are grouped by date: **Overdue**, **Today**, **Tomorrow**, **This week**, **Next week**,
-**Later** and **No date**, with past and finished ones under **Completed**. Tap the filter button at
+Quizzes are grouped by date: **Today**, **Tomorrow**, **This week**, **Next week**, **Later** and
+**No date**. A quiz can't be overdue: once its day has passed it moves to **Completed**. Tap the filter button at
 the top of the list to show only one **Subject** (shared with To do, Tasks and Study), or to
 **Sort by** **Date**, **Subject** or **Type**, which puts **Final Exam** above every other **Test**.
 
