@@ -56,12 +56,20 @@ you've missed; tap it to open the subject's Attendance tab.
 
 Classes get cancelled and moved. Change one date without touching the rest of the term:
 
-- **Cancel a date** removes the class on one date. The date you opened the class from is filled in;
+- **Cancel a date** calls off the class on one date. The date you opened the class from is filled in;
   choose another if you need to.
 - **Reschedule a date** moves one date to another day and time: pick the date, then where it's
   **Moved to**, with its **Start** and **End**.
 
 The change shows everywhere: the Planner, the Dashboard, reminders, attendance and Google Calendar.
+
+On the Planner a cancelled class keeps its place, crossed out and marked **Cancelled**, so you can see
+what happened to it. It has no attendance to mark. To undo a change, open the class and tap **×**
+beside the date under **One-off changes**.
+
+![A cancelled class on the Day view, crossed out and marked Cancelled](../img/phone-planner-cancelled.png){ width="240" }
+![The same class on the Week view, outlined and crossed out](../img/phone-planner-week-cancelled.png){ width="240" }
+
 To cancel classes for a public holiday across all your subjects, add a
 [holiday](calendar.md#holidays) instead.
 
