@@ -19,7 +19,7 @@ A subject has six tabs:
 | **Schedule** | Its weekly classes |
 | **Attendance** | How much you've missed, and every class so far with its mark. See [Attendance](attendance.md) |
 | **Tasks** | Its tasks, with the number still open on the tab |
-| **Tests** | Its quizzes, tests and exams |
+| **Quizzes** | Its quizzes, tests and exams |
 | **Grades** | Your marks so far, your standing and the grade you're heading for |
 
 On a tablet in landscape or a large window, the subject opens beside the list.

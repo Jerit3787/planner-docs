@@ -30,7 +30,7 @@ Events show in the Planner on their days and along the top of the week view.
 
 A holiday is a day, or several, when **classes will not meet**, such as a public holiday.
 
-![New entry with Holiday chosen: Classes will not meet on these days](../img/phone-holiday-new.png){ width="260" }
+![New holiday: Classes will not meet on these days](../img/phone-holiday-new.png){ width="260" }
 
 1. Tap **+** and choose **Add holiday**, or choose **Holiday** at the top of a new entry.
 2. Enter a title and its dates, then **Save**.

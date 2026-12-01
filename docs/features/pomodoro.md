@@ -12,11 +12,11 @@ Pomodoro** on a test). The timer starts straight away on it.
 **On a list of things:** tap the timer button at the top of **Tasks**, **Study** or **Quizzes**, or
 press ⇧⌘F (Ctrl+Shift+F). Then three short steps:
 
-![What are you working on? A list of tasks, tests and topics to tick](../img/phone-focus-plan.png){ width="200" }
+![What to work on: a list of tasks, tests and topics to tick](../img/phone-focus-plan.png){ width="200" }
 ![Session settings: number of sessions, session length, short and long breaks](../img/phone-focus-settings.png){ width="200" }
 ![Ready to start: the session laid out as a bar, with the total time and breaks](../img/phone-focus-ready.png){ width="200" }
 
-1. **What are you working on?** Tick one or more tasks, tests and study topics, in the order you'll
+1. **What to work on.** Tick one or more tasks, tests and study topics, in the order you'll
    do them, then **Next**.
 2. **Session settings.** The **Number of sessions**, the **Session length**, the **Short break** and
    **Long break** in minutes, and how often the long break comes (**Long break every**). The defaults

@@ -4,7 +4,7 @@ Settings is a list of pages. On a phone, open it from the gear at the top right 
 [Dashboard](dashboard.md); on wider screens it's at the bottom of the sidebar. Tap a row to open it.
 On a tablet in landscape or a large window, the page opens beside the list.
 
-![Settings: Appearance, Reminders, Google Calendar, Your university, Class and exam lengths, Attendance…](../img/phone-settings.png){ width="240" }
+![Settings: Appearance, Reminders, Google Calendar, Your university, Default lengths, Attendance…](../img/phone-settings.png){ width="240" }
 ![…then Password & email, Account, Your data, Privacy and About](../img/phone-settings-more.png){ width="240" }
 
 | Page | What it's for |
@@ -13,7 +13,7 @@ On a tablet in landscape or a large window, the page opens beside the list.
 | [Reminders](#reminders) | Class and deadline reminders on this device |
 | [Google Calendar](#google-calendar) | A calendar in your Google account that follows your planner |
 | [Your university](#your-university) | Where you study, timetable import, and kept logins |
-| [Class and exam lengths](#class-and-exam-lengths) | Default lengths and named exam start times |
+| [Default lengths](#default-lengths) | Default lengths and named exam start times |
 | [Attendance](attendance.md#settings) | Tracking, the warning and barring lines, alerts and marking |
 | [Password & email](#password-email) | Your sign-in details |
 | [Account](#account) | Sync status, sign out, or delete your account |
@@ -69,7 +69,7 @@ Where you study and what the app does for it: **Import timetable**, changing uni
 semesters kept up to date with your portal, with **Refresh now** and **Forget my login**. Keeping a
 login isn't available on the web. See [Import from your university](university-import.md).
 
-## Class and exam lengths
+## Default lengths
 
 - **Default class length (minutes)** fills in a class's or a quiz's end time when you pick its start.
 - **Default exam length (minutes)** does the same for a final exam.

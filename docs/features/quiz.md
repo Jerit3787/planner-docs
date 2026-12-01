@@ -38,7 +38,7 @@ Choose **Final Exam** at the top of the form. It adds:
 
 - **Seat or table number**, shown in the list and the details, so you know where to go on the day;
 - a default end time from your **default exam length**, which you set in
-  [Settings → Class and exam lengths](settings.md#class-and-exam-lengths).
+  [Settings → Default lengths](settings.md#default-lengths).
 
 A final exam's score isn't typed in. It's worked back from the subject's final grade once you set
 it under [Subjects](academics.md#marks-and-grades).
@@ -48,7 +48,7 @@ Add a **Notes** line for anything you'll need on the day, such as "Bring your st
 ## Before the test
 
 Open a test to see its **Related topics**, each with its progress, and an **Overall** figure for how
-ready you are. **Focus with Pomodoro** starts a [focus session](pomodoro.md) on it.
+ready you are. **Start Pomodoro** starts a [focus session](pomodoro.md) on it.
 
 The nearest tests also drive the Dashboard's **Focus suggestions**, which list the linked topics
 you're least ready for first.

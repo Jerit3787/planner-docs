@@ -26,7 +26,7 @@ On a tablet in landscape or a large window, the week view shows all seven days a
 
 Tap **+** and choose **Add class**. The same menu adds a task, test, study topic, event or holiday.
 
-![The + menu: Add class, Add task, Add test, Add topic, Add event, Add holiday](../img/phone-planner-add.png){ width="240" }
+![The + menu: Add class, Add task, Add quiz, Add topic, Add event, Add holiday](../img/phone-planner-add.png){ width="240" }
 ![New class: subject, days, times, location, how it repeats and which weeks it runs](../img/phone-class-new.png){ width="240" }
 
 1. Choose the **Subject**. Add the subject first in [Subjects](academics.md#subjects) if it isn't
@@ -40,7 +40,7 @@ Tap **+** and choose **Add class**. The same menu adds a task, test, study topic
 6. Choose **Save**.
 
 When you pick a start time first, the end time is filled in from your default class length in
-[Settings → Class and exam lengths](settings.md#class-and-exam-lengths). Change it if this class runs
+[Settings → Default lengths](settings.md#default-lengths). Change it if this class runs
 longer.
 
 ## Class details
