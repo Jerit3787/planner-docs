@@ -39,8 +39,9 @@ The welcome screen offers three ways in:
    device. Skipped on the web, and when reminders are already on.
 7. **Your week is ready.** A summary of the classes and subjects you added.
 8. **Keep your semester safe.** Create an account to sync across devices (Google, email, or Apple on
-   Apple devices), or choose **Not now, keep it on this device** to carry on as a guest. See
-   [Guest mode vs. an account](guest-vs-account.md).
+   Apple devices and the web), or choose **Not now, keep it on this device** to carry on as a guest.
+   On Windows and Linux, **Continue in your browser** creates the account on the Planner website.
+   See [Guest mode vs. an account](guest-vs-account.md).
 
 Nothing from your portal is saved until you continue from **Your subjects**.
 

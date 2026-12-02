@@ -11,13 +11,29 @@ clearing its local data, or losing the device can remove the only copy of those 
 
 ## Using an account
 
-Sign in with Google or email; Apple sign-in is available on Apple platforms. An account lets the app
-sync planner records across devices when they are online. A network connection is needed to sign in
-and sync.
+Sign in with Google or email. Apple sign-in is available on iPhone, iPad, Mac and the web, and a
+passkey works once you have added one. An account lets the app sync planner records across devices
+when they are online. A network connection is needed to sign in and sync.
 
-If you start as a guest, you can create an account later from **Settings → Account** using
-**Create an account to sync**. Your existing planner data comes with you. You can also export a backup
-and restore it on another device; see [Export and Import](../data/export-import.md).
+New accounts are made at the end of [setup](onboarding.md). On the sign-in screen, **New here? Get
+started** takes you there. If you start as a guest, you can create an account later from
+**Settings → Account** using **Create an account to sync**. Your existing planner data comes with you.
+You can also export a backup and restore it on another device; see
+[Export and Import](../data/export-import.md).
+
+### Signing in on Windows and Linux
+
+The Windows and Linux apps sign you in through your web browser:
+
+1. Choose **Continue in your browser**. The Planner website opens.
+2. Sign in there with Google, Apple, email or a passkey, or choose **Continue as** if you are
+   already signed in on that browser. Only continue if you started from the Planner app on this
+   computer.
+3. When your browser asks, choose to open Stutastic Planner. The app finishes signing in.
+
+If the app doesn't open, choose **Planner didn't open?** on the website and copy the code it shows.
+Then, in the app, choose **Paste a code** and enter it. The code works once, for two minutes. It signs
+in to your account, so never share it with anyone.
 
 ## Signing out or deleting data
 
@@ -26,6 +42,10 @@ stored on the device. Create an account first if you want to keep it.
 
 For a signed-in account, **Sign out** keeps the cloud account, while **Delete my account** removes
 the account and its synced planner records.
+
+!!! note "Accounts that use Apple sign-in"
+    Delete an account that signs in with Apple from the iPhone, iPad, Mac, Windows or Linux app. The
+    web app can't remove Planner's access to your Apple ID, so it asks you to use one of those.
 
 Leaving guest mode, signing out and deleting an account all leave the device as if the app had just
 been installed:
