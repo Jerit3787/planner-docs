@@ -19,7 +19,7 @@ On a tablet in landscape or a large window, the page opens beside the list.
 | [Account](#account) | Sync status, sign out, or delete your account |
 | [Your data](#your-data) | Export a backup or restore one |
 | [Privacy](#privacy) | Usage analytics |
-| [About](#about) | Version, this site, support and updates |
+| [About](#about) | Version, what's new, updates, support and legal |
 
 ## Appearance
 
@@ -106,6 +106,16 @@ have or replacing it. See [Export and import](../data/export-import.md).
 
 ## About
 
-The installed **Version**, a link to this **Documentation**, and **Support** for searching issues or
-reporting a bug. On Windows and Linux, **Check for updates** looks for a newer version; other
-platforms update from their app store. The app also tells you when a new version is ready.
+The installed version, with **What's new**: the latest changes, and **View update history** for
+every release before it. Below that, this **Documentation**, **Support** for searching issues or
+reporting a bug, the **Privacy Policy**, the **Terms**, and the **Open source licenses** Planner is
+built with.
+
+Planner tells you when a new version is ready:
+
+- **iPhone, iPad and Mac** check the App Store, and **Android** checks Google Play. When there's a
+  newer version, **Open App Store** or **Open Play Store** takes you to it. About shows
+  **You're up to date** or **Update available** once the store has answered.
+- **Windows and Linux** use **Check for updates**. On Windows and with the AppImage, the update
+  installs and Planner restarts. With the `.deb`, you get a link to download the new package.
+- **The web app** is always the newest version, so it says **You're up to date**.
