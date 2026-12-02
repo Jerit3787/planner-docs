@@ -62,6 +62,14 @@ first.
 
 Planner then creates a calendar of its own in your Google account and keeps your classes, tasks and
 tests in it as your planner changes. It never touches your other calendars.
+
+On Windows and Linux, **Connect** opens Stutastic Planner in your browser, the same way signing in
+does. Check it shows the account you use in the app, choose **Connect Google Calendar**, then let
+the browser open the app again.
+
+If this page says **Not connected** after it used to say Connected, Google Calendar was
+disconnected. Choose **Connect** once to set it up again.
+
 **Let Google Calendar remind me too** adds Google's own reminders to those events. It's off by
 default; turn it on if you'd like Google to remind you as well as the app.
 
