@@ -137,5 +137,7 @@ Planner tells you when a new version is ready:
   newer version, **Open App Store** or **Open Play Store** takes you to it. About shows
   **You're up to date** or **Update available** once the store has answered.
 - **Windows and Linux** use **Check for updates**. On Windows and with the AppImage, the update
-  installs and Planner restarts. With the `.deb`, you get a link to download the new package.
+  installs and Planner restarts. With the `.deb`, **Install and restart** asks for your
+  computer's password, then installs the new package and restarts. If the install can't finish,
+  **Download instead** gets you the package to install yourself.
 - **The web app** is always the newest version, so it says **You're up to date**.
