@@ -90,5 +90,5 @@ for its actions, such as **Mark done** on a task.
 
 Planner keeps running in the system tray when you close its window, so reminders still arrive. Click
 the tray icon to bring the window back, or right-click it for its menu. Two switches in
-**Settings → Reminders** control this: **Start at login** and **Keep running in the tray**.
+**Settings → Startup & tray** control this: **Start at login** and **Keep running in the tray**.
 Reminders arrive only while Planner is running.

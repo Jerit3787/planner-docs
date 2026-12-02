@@ -15,6 +15,7 @@ On a tablet in landscape or a large window, the page opens beside the list.
 | [Your university](#your-university) | Where you study, timetable import, and kept logins |
 | [Default lengths](#default-lengths) | Default lengths and named exam start times |
 | [Attendance](attendance.md#settings) | Tracking, the warning and barring lines, alerts and marking |
+| [Startup & tray](#startup-tray) | Linux only: start at login, and keep running when closed |
 | [Password & email](#password-email) | Your sign-in details |
 | [Account](#account) | Sync status, sign out, or delete your account |
 | [Your data](#your-data) | Export a backup or restore one |
@@ -37,6 +38,17 @@ These are kept on this device, so your phone and computer can differ.
 ## Reminders
 
 Turn on **Remind me**, then choose what you're reminded about. See [Reminders](notifications.md).
+
+## Startup & tray
+
+On Linux only. Linux has no way to deliver a reminder while Planner is closed, so Planner keeps
+itself running:
+
+- **Start at login** opens Planner in the tray when you sign in to your computer.
+- **Keep running in the tray** keeps Planner running when you close its window.
+
+Both are on to begin with. With either off, reminders arrive only while Planner is open, and
+**Reminders** says so.
 
 ## Google Calendar
 

@@ -37,8 +37,8 @@ Turning **Remind me** off cancels every reminder already scheduled on the device
 
 - **iPhone, iPad, Android, Mac and Windows:** reminders arrive whether or not the app is open.
 - **Linux:** reminders arrive only while Planner is running. **Start at login** and
-  **Keep running in the tray**, on this page, keep it running in the background; closing the window
-  then leaves it in the tray.
+  **Keep running in the tray**, in **Settings → Startup & tray**, keep it running in the background;
+  closing the window then leaves it in the tray. With either off, this page says so.
 - **Web:** reminders aren't available. Use one of the apps, or connect
   [Google Calendar](settings.md#google-calendar) and let it remind you.
 
