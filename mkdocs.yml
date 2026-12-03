@@ -61,6 +61,7 @@ nav:
       - Attendance: features/attendance.md
       - Focus sessions: features/pomodoro.md
       - Reminders: features/notifications.md
+      - Widgets: features/widgets.md
       - Settings: features/settings.md
   - Offline & Sync: offline-and-sync.md
   - Your Data:

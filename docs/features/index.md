@@ -17,6 +17,7 @@ subject, so the app can show them together and work out your grades.
 | Attendance | The classes you miss, and how close you are to being barred | [Attendance](attendance.md) |
 | Focus sessions | A Pomodoro timer that logs time against your work | [Focus sessions](pomodoro.md) |
 | Reminders | Notifications before class and about what's due | [Reminders](notifications.md) |
+| Widgets | Your next class, your day and what's due on the home screen | [Widgets](widgets.md) |
 | Settings | Appearance, Google Calendar, account, backups and more | [Settings](settings.md) |
 
 ## What differs by platform
@@ -26,6 +27,7 @@ subject, so the app can show them together and work out your grades.
 | Works offline | Yes | Yes | Yes | Yes | Yes, once loaded |
 | Reminders | Yes | Yes | Yes | Yes (Linux: while Planner is running) | No |
 | Focus timer outside the app | Lock Screen and Dynamic Island | Notification | — | — | — |
+| Home-screen widgets | Home Screen and iPhone Lock Screen | Home screen | — | — | — |
 | Keep a university login for timetable refresh | Yes | Yes | Yes | Yes | No |
 | IIUM timetable import | Yes | Yes | Yes | Yes | No |
 | Menu bar and keyboard shortcuts | Shortcuts with a keyboard | Shortcuts with a keyboard | Menu bar and shortcuts | Shortcuts | Shortcuts |
