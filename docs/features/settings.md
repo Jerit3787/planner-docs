@@ -70,6 +70,10 @@ the browser open the app again.
 If this page says **Not connected** after it used to say Connected, Google Calendar was
 disconnected. Choose **Connect** once to set it up again.
 
+If your Planner calendar shows the same class or deadline more than once, **Disconnect** and then
+**Connect** again. That removes the old calendar and builds a fresh one with one copy of each.
+Updates only change what's new, so the copies don't come back.
+
 **Let Google Calendar remind me too** adds Google's own reminders to those events. It's off by
 default; turn it on if you'd like Google to remind you as well as the app.
 
