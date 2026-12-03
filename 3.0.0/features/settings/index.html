@@ -1056,6 +1056,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#startup-tray" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Startup &amp; tray
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#google-calendar" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1430,6 +1441,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#startup-tray" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Startup &amp; tray
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#google-calendar" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1573,6 +1595,10 @@ On a tablet in landscape or a large window, the page opens beside the list.</p>
 <td>Tracking, the warning and barring lines, alerts and marking</td>
 </tr>
 <tr>
+<td><a href="#startup-tray">Startup &amp; tray</a></td>
+<td>Linux only: start at login, and keep running when closed</td>
+</tr>
+<tr>
 <td><a href="#password-email">Password &amp; email</a></td>
 <td>Your sign-in details</td>
 </tr>
@@ -1590,7 +1616,7 @@ On a tablet in landscape or a large window, the page opens beside the list.</p>
 </tr>
 <tr>
 <td><a href="#about">About</a></td>
-<td>Version, this site, support and updates</td>
+<td>Version, what's new, updates, support and legal</td>
 </tr>
 </tbody>
 </table>
@@ -1607,6 +1633,15 @@ On a tablet in landscape or a large window, the page opens beside the list.</p>
 <p>These are kept on this device, so your phone and computer can differ.</p>
 <h2 id="reminders">Reminders<a class="headerlink" href="#reminders" title="Permanent link">&para;</a></h2>
 <p>Turn on <strong>Remind me</strong>, then choose what you're reminded about. See <a href="../notifications/">Reminders</a>.</p>
+<h2 id="startup-tray">Startup &amp; tray<a class="headerlink" href="#startup-tray" title="Permanent link">&para;</a></h2>
+<p>On Linux only. Linux has no way to deliver a reminder while Planner is closed, so Planner keeps
+itself running:</p>
+<ul>
+<li><strong>Start at login</strong> opens Planner in the tray when you sign in to your computer.</li>
+<li><strong>Keep running in the tray</strong> keeps Planner running when you close its window.</li>
+</ul>
+<p>Both are on to begin with. With either off, reminders arrive only while Planner is open, and
+<strong>Reminders</strong> says so.</p>
 <h2 id="google-calendar">Google Calendar<a class="headerlink" href="#google-calendar" title="Permanent link">&para;</a></h2>
 <p>Google Calendar is optional and needs a Stutastic Planner account. A guest sees <strong>Sign in</strong> here
 first.</p>
@@ -1616,8 +1651,16 @@ first.</p>
 <li>Sign in to Google and allow access.</li>
 </ol>
 <p>Planner then creates a calendar of its own in your Google account and keeps your classes, tasks and
-tests in it as your planner changes. It never touches your other calendars.
-<strong>Let Google Calendar remind me too</strong> adds Google's own reminders to those events. It's off by
+tests in it as your planner changes. It never touches your other calendars.</p>
+<p>On Windows and Linux, <strong>Connect</strong> opens Stutastic Planner in your browser, the same way signing in
+does. Check it shows the account you use in the app, choose <strong>Connect Google Calendar</strong>, then let
+the browser open the app again.</p>
+<p>If this page says <strong>Not connected</strong> after it used to say Connected, Google Calendar was
+disconnected. Choose <strong>Connect</strong> once to set it up again.</p>
+<p>If your Planner calendar shows the same class or deadline more than once, <strong>Disconnect</strong> and then
+<strong>Connect</strong> again. That removes the old calendar and builds a fresh one with one copy of each.
+Updates only change what's new, so the copies don't come back.</p>
+<p><strong>Let Google Calendar remind me too</strong> adds Google's own reminders to those events. It's off by
 default; turn it on if you'd like Google to remind you as well as the app.</p>
 <p><strong>Disconnect</strong> stops the connection and asks Google to remove the Planner calendar. Deleting your
 account disconnects it too. If the app can't confirm the calendar was removed, account deletion stops
@@ -1661,9 +1704,21 @@ have or replacing it. See <a href="../../data/export-import/">Export and import<
 <p><strong>Usage analytics</strong> turns anonymous usage statistics on or off for this device. See the
 <a href="../../data/privacy-policy/">Privacy Policy</a>.</p>
 <h2 id="about">About<a class="headerlink" href="#about" title="Permanent link">&para;</a></h2>
-<p>The installed <strong>Version</strong>, a link to this <strong>Documentation</strong>, and <strong>Support</strong> for searching issues or
-reporting a bug. On Windows and Linux, <strong>Check for updates</strong> looks for a newer version; other
-platforms update from their app store. The app also tells you when a new version is ready.</p>
+<p>The installed version, with <strong>What's new</strong>: the latest changes, and <strong>View update history</strong> for
+every release before it. Below that, this <strong>Documentation</strong>, <strong>Support</strong> for searching issues or
+reporting a bug, the <strong>Privacy Policy</strong>, the <strong>Terms</strong>, and the <strong>Open source licenses</strong> Planner is
+built with.</p>
+<p>Planner tells you when a new version is ready:</p>
+<ul>
+<li><strong>iPhone, iPad and Mac</strong> check the App Store, and <strong>Android</strong> checks Google Play. When there's a
+  newer version, <strong>Open App Store</strong> or <strong>Open Play Store</strong> takes you to it. About shows
+  <strong>You're up to date</strong> or <strong>Update available</strong> once the store has answered.</li>
+<li><strong>Windows and Linux</strong> use <strong>Check for updates</strong>. On Windows and with the AppImage, the update
+  installs and Planner restarts. With the <code>.deb</code>, <strong>Install and restart</strong> asks for your
+  computer's password, then installs the new package and restarts. If the install can't finish,
+  <strong>Download instead</strong> gets you the package to install yourself.</li>
+<li><strong>The web app</strong> is always the newest version, so it says <strong>You're up to date</strong>.</li>
+</ul>
 
 
 
