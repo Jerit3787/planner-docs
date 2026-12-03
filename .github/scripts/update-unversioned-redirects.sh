@@ -17,7 +17,7 @@ write_redirect() {
   local path="$1"
   local destination="$2"
   local title="$3"
-  local target="/latest/${destination}/"
+  local target="/latest/${destination}${destination:+/}"
 
   mkdir -p "${redirect_dir}/${path}"
   cat > "${redirect_dir}/${path}/index.html" <<EOF
@@ -29,7 +29,7 @@ write_redirect() {
     <meta http-equiv="refresh" content="0; url=${target}">
     <link rel="canonical" href="https://docs.planner.danplace.tech${target}">
     <title>${title} - Stutastic Planner Docs</title>
-    <script>window.location.replace("${target}");</script>
+    <script>window.location.replace("${target}" + window.location.search + window.location.hash);</script>
   </head>
   <body>
     <p>This page has moved to <a href="${target}">${title}</a>.</p>
@@ -38,14 +38,45 @@ write_redirect() {
 EOF
 }
 
-write_redirect "support" "support" "Support"
-write_redirect "data/privacy-policy" "data/privacy-policy" "Privacy policy"
+# Every unversioned page URL points at the same page in latest: the pages
+# left at the root by the deploys before versioning (2026-09-25) used to keep
+# serving their old text to anyone with an old link or a search result, and
+# pages added since then had no unversioned URL at all. Only Help and Privacy
+# were redirected before 2026-12-03.
+page_title() {
+  sed -n 's:.*<title>\(.*\)</title>.*:\1:p' "$1" | sed -n 1p | sed 's/ - Stutastic Planner.*$//'
+}
 
-git -C "$redirect_dir" add -- support/index.html data/privacy-policy/index.html
+changed=()
+while IFS= read -r page; do
+  path="${page%/index.html}"
+  [ "$path" = "index.html" ] && continue
+  case "$path" in
+    latest|latest/*|[0-9]*) continue ;;
+  esac
+  if [ -f "${redirect_dir}/latest/${path}/index.html" ]; then
+    destination="$path"
+    title="$(page_title "${redirect_dir}/latest/${path}/index.html")"
+  else
+    # Gone from the current docs: the home page is the closest there is.
+    destination=""
+    title="Stutastic Planner Docs"
+  fi
+  write_redirect "$path" "$destination" "${title:-Stutastic Planner Docs}"
+  changed+=("${path}/index.html")
+done < <(
+  cd "$redirect_dir"
+  {
+    find . -path ./latest -prune -o -path './[0-9]*' -prune -o -name index.html -print
+    (cd latest/ && find . -name index.html -print)
+  } | sed 's#^\./##' | sort -u
+)
+
+git -C "$redirect_dir" add -- "${changed[@]}"
 if git -C "$redirect_dir" diff --cached --quiet; then
-  echo "Unversioned Help and Privacy redirects already point to latest"
+  echo "Unversioned page URLs already point to latest"
   exit 0
 fi
 
-git -C "$redirect_dir" commit -m "chore(docs): redirect Help and Privacy URLs to latest"
+git -C "$redirect_dir" commit -m "chore(docs): redirect unversioned page URLs to latest"
 git -C "$redirect_dir" push origin HEAD:gh-pages
