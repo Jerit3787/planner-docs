@@ -56,9 +56,9 @@ The arrow at the top shrinks the full timer back to the bar.
 - **Android:** an ongoing notification shows the phase, the time left and a bar for the whole
   session. The bar fills up as you go and moves on to the next block by itself, even while
   you're in another app. On Android 16 and later the bar is split into your focus blocks and
-  breaks. While paused, the notification says so. If you swipe Planner away from your recent
-  apps, the notification goes away too; open Planner again and your session is where it should
-  be.
+  breaks. Use its **Pause** and **Resume** buttons without opening Planner; while paused, the
+  notification says so. If you swipe Planner away from your recent apps, the notification goes
+  away too; open Planner again and your session is where it should be.
 
 The timer keeps time even if the app is closed: come back and it's where it should be. While a
 session is running, Planner keeps your screen on.
