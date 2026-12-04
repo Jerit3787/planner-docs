@@ -838,10 +838,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#paste-a-timetable" class="md-nav__link">
+  <a href="#import-a-spreadsheet" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Paste a timetable
+        Import a spreadsheet
       
     </span>
   </a>
@@ -1532,10 +1532,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#paste-a-timetable" class="md-nav__link">
+  <a href="#import-a-spreadsheet" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Paste a timetable
+        Import a spreadsheet
       
     </span>
   </a>
@@ -1656,20 +1656,47 @@ beside the date under <strong>One-off changes</strong>.</p>
 </ol>
 <p>Weeks A and B then alternate from that date.</p>
 <h2 id="bring-in-a-timetable">Bring in a timetable<a class="headerlink" href="#bring-in-a-timetable" title="Permanent link">&para;</a></h2>
-<p>The <strong>⋯</strong> menu at the top of the Planner has three ways to add classes in bulk, and one way out:</p>
-<p><img alt="The Planner menu: Export to a calendar, Import from your university, Paste a timetable" src="../../img/phone-planner-menu.png" width="240" />
-<img alt="Import timetable, with one class per line" src="../../img/phone-paste-timetable.png" width="240" /></p>
+<p>The <strong>⋯</strong> menu at the top of the Planner has two ways to add classes in bulk, and one way out:</p>
+<p><img alt="The Planner menu: Export to a calendar, Import from your university, Import a spreadsheet" src="../../img/phone-planner-menu.png" width="240" />
+<img alt="Import timetable: the preview ticks new classes and flags ones already added or clashing" src="../../img/phone-import-spreadsheet.png" width="240" /></p>
 <h3 id="import-from-your-university">Import from your university<a class="headerlink" href="#import-from-your-university" title="Permanent link">&para;</a></h3>
 <p>Signs in to your student portal and brings in your subjects and classes. See
 <a href="../university-import/">Import from your university</a>.</p>
-<h3 id="paste-a-timetable">Paste a timetable<a class="headerlink" href="#paste-a-timetable" title="Permanent link">&para;</a></h3>
-<p>Type or paste one class per line: the subject code, the day, the start and end times, and optionally
-the location, the week (<code>all</code>, <code>a</code> or <code>b</code>) and how it repeats (<code>weekly</code> or <code>biweekly</code>). For example:</p>
-<div class="highlight"><pre><span></span><code>CSC 2103,mon,09:00,11:00,Lecture Hall 2
-CSC 2103,wed,14:00,16:00,Computer Lab 3
-CSC 2301,fri,09:00,10:00,Room B210,a,biweekly
+<h3 id="import-a-spreadsheet">Import a spreadsheet<a class="headerlink" href="#import-a-spreadsheet" title="Permanent link">&para;</a></h3>
+<p>Bring in a timetable you already have as a spreadsheet. Choose <strong>Choose file</strong> and pick an Excel
+(<code>.xlsx</code>) or CSV file, or copy the rows in your spreadsheet app and paste them into the box below,
+then choose <strong>Preview</strong>.</p>
+<p>Put one class per row, with a first row naming the columns, for example:</p>
+<div class="highlight"><pre><span></span><code>Day, Subject, Start, End, Room
+Mon, CSC 2103, 09:00, 11:00, Lecture Hall 2
+Wed, CSC 2103, 14:00, 16:00, Computer Lab 3
+Fri, Data Structures, 2:00 PM, 3:00 PM, Room B210
 </code></pre></div>
-<p>Choose <strong>Preview</strong> to check the rows, match each code to a subject, then <strong>Import</strong>.</p>
+<ol>
+<li><strong>Columns.</strong> The app guesses which column is the day, subject, start and end time, and room,
+   from headers such as <em>Day</em>, <em>Subject</em>, <em>Start</em>, <em>End</em> and <em>Room</em> (or <em>Hari</em>, <em>Kursus</em>, <em>Mula</em>,
+   <em>Tamat</em> and <em>Bilik</em>). Change any guess that's wrong. A <em>Week</em> column with <code>A</code> or <code>B</code> makes a
+   class alternate weeks.</li>
+<li>
+<p><strong>Preview.</strong> Every row is listed with a tick box. Rows are tagged:</p>
+<ul>
+<li><strong>new</strong>: no subject of yours matches it, by code or by name.</li>
+<li><strong>already added</strong>: that subject already has this class. It starts unticked.</li>
+<li><strong>conflict</strong>: it overlaps a different subject's class, already in your timetable or elsewhere
+  in the file.</li>
+</ul>
+<p>A row that can't be imported says why, such as <em>No day</em> or <em>No start time</em>.
+3. <strong>New subjects.</strong> Leave <strong>Create new subjects</strong> on to add the subjects the file needs. Turn it
+   off to skip their rows instead.
+4. <strong>Import.</strong> The button shows how many classes will be added.</p>
+</li>
+</ol>
+<p>If the semester's programme has no time zone yet, a <strong>Timezone</strong> field appears, set to your device's
+time zone. Change it if your classes are somewhere else.</p>
+<p>Older Excel files (<code>.xls</code>) can't be read. Open the file in your spreadsheet app and save it as
+<code>.xlsx</code> or <code>.csv</code>.</p>
+<p>You can also leave out the header row and give the columns in this order: subject, day, start, end,
+and optionally room, week (<code>all</code>, <code>a</code> or <code>b</code>) and repeat (<code>weekly</code> or <code>biweekly</code>).</p>
 <h3 id="export-to-a-calendar">Export to a calendar<a class="headerlink" href="#export-to-a-calendar" title="Permanent link">&para;</a></h3>
 <p>Saves an <code>.ics</code> file of the semester's classes. Open it in Apple Calendar, Google Calendar, Outlook or
 any calendar app that reads iCalendar files. It's a one-off copy; for a calendar that stays up to
