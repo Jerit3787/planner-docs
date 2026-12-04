@@ -56,7 +56,8 @@ The arrow at the top shrinks the full timer back to the bar.
 - **Android:** an ongoing notification shows the phase, the time left and a bar for the whole
   session. On Android 16 and later the bar is split into your focus blocks and breaks.
 
-The timer keeps time even if the app is closed: come back and it's where it should be.
+The timer keeps time even if the app is closed: come back and it's where it should be. While a
+session is running, Planner keeps your screen on.
 
 ## When your list is done
 
@@ -70,7 +71,9 @@ When you've finished everything you ticked, the app asks **Nothing left in your 
 
 ## Where the time goes
 
-Every focus block you finish is logged against the subject of what you were working on. It shows on
+Time in a focus block is logged against the subject of what you were working on, including a block
+you skip or end early. If you move to the next thing partway through a block, the time is split
+between their subjects. Breaks and paused time don't count. Focus time shows on
 the [Dashboard](dashboard.md) in **Focus time by subject**, for this week or this semester, and keeps
 your **Streak** going.
 
