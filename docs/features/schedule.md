@@ -88,28 +88,54 @@ Weeks A and B then alternate from that date.
 
 ## Bring in a timetable
 
-The **⋯** menu at the top of the Planner has three ways to add classes in bulk, and one way out:
+The **⋯** menu at the top of the Planner has two ways to add classes in bulk, and one way out:
 
-![The Planner menu: Export to a calendar, Import from your university, Paste a timetable](../img/phone-planner-menu.png){ width="240" }
-![Import timetable, with one class per line](../img/phone-paste-timetable.png){ width="240" }
+![The Planner menu: Export to a calendar, Import from your university, Import a spreadsheet](../img/phone-planner-menu.png){ width="240" }
+![Import timetable: the preview ticks new classes and flags ones already added or clashing](../img/phone-import-spreadsheet.png){ width="240" }
 
 ### Import from your university
 
 Signs in to your student portal and brings in your subjects and classes. See
 [Import from your university](university-import.md).
 
-### Paste a timetable
+### Import a spreadsheet
 
-Type or paste one class per line: the subject code, the day, the start and end times, and optionally
-the location, the week (`all`, `a` or `b`) and how it repeats (`weekly` or `biweekly`). For example:
+Bring in a timetable you already have as a spreadsheet. Choose **Choose file** and pick an Excel
+(`.xlsx`) or CSV file, or copy the rows in your spreadsheet app and paste them into the box below,
+then choose **Preview**.
+
+Put one class per row, with a first row naming the columns, for example:
 
 ```text
-CSC 2103,mon,09:00,11:00,Lecture Hall 2
-CSC 2103,wed,14:00,16:00,Computer Lab 3
-CSC 2301,fri,09:00,10:00,Room B210,a,biweekly
+Day, Subject, Start, End, Room
+Mon, CSC 2103, 09:00, 11:00, Lecture Hall 2
+Wed, CSC 2103, 14:00, 16:00, Computer Lab 3
+Fri, Data Structures, 2:00 PM, 3:00 PM, Room B210
 ```
 
-Choose **Preview** to check the rows, match each code to a subject, then **Import**.
+1. **Columns.** The app guesses which column is the day, subject, start and end time, and room,
+   from headers such as *Day*, *Subject*, *Start*, *End* and *Room* (or *Hari*, *Kursus*, *Mula*,
+   *Tamat* and *Bilik*). Change any guess that's wrong. A *Week* column with `A` or `B` makes a
+   class alternate weeks.
+2. **Preview.** Every row is listed with a tick box. Rows are tagged:
+    - **new**: no subject of yours matches it, by code or by name.
+    - **already added**: that subject already has this class. It starts unticked.
+    - **conflict**: it overlaps a different subject's class, already in your timetable or elsewhere
+      in the file.
+
+    A row that can't be imported says why, such as *No day* or *No start time*.
+3. **New subjects.** Leave **Create new subjects** on to add the subjects the file needs. Turn it
+   off to skip their rows instead.
+4. **Import.** The button shows how many classes will be added.
+
+If the semester's programme has no time zone yet, a **Timezone** field appears, set to your device's
+time zone. Change it if your classes are somewhere else.
+
+Older Excel files (`.xls`) can't be read. Open the file in your spreadsheet app and save it as
+`.xlsx` or `.csv`.
+
+You can also leave out the header row and give the columns in this order: subject, day, start, end,
+and optionally room, week (`all`, `a` or `b`) and repeat (`weekly` or `biweekly`).
 
 ### Export to a calendar
 

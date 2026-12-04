@@ -50,4 +50,4 @@ Create an account afterwards from **Settings → Account** if you want it synced
 
 To add classes rather than a whole planner, use the Planner's menu:
 [Import from your university](../features/university-import.md) or
-[Paste a timetable](../features/schedule.md#paste-a-timetable).
+[Import a spreadsheet](../features/schedule.md#import-a-spreadsheet).

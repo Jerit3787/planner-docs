@@ -50,7 +50,7 @@ Change `TODAY` in the script to move the whole semester around a different captu
 | `phone-welcome`, `phone-setup-1`, `phone-setup-2`, `phone-no-semester` | First-run setup |
 | `phone-todo`, `ipad-dashboard`, `ipad-tasks-detail` | Getting around |
 | `phone-dashboard`, `phone-dashboard-trends`, `phone-dashboard-dark`, `ipad-dashboard-wide` | Home, Dashboard |
-| `phone-planner-month`, `-week`, `-day`, `-add`, `-menu`, `phone-class-new`, `phone-class-detail`, `phone-class-cancel-date`, `phone-planner-cancelled`, `phone-planner-week-cancelled`, `phone-paste-timetable`, `ipad-planner-week-wide` | Planner |
+| `phone-planner-month`, `-week`, `-day`, `-add`, `-menu`, `phone-class-new`, `phone-class-detail`, `phone-class-cancel-date`, `phone-planner-cancelled`, `phone-planner-week-cancelled`, `phone-import-spreadsheet`, `ipad-planner-week-wide` | Planner |
 | `phone-todo`, `phone-holiday-new` | To do, events and holidays |
 | `phone-tasks`, `phone-task-detail`, `phone-task-new`, `phone-coursework-filter` | Tasks |
 | `phone-study` | Study topics |

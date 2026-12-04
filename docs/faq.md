@@ -34,8 +34,9 @@ automatically. If that cleanup cannot be confirmed, deletion stops so you can re
 
 **Can I import a timetable?**
 Yes, two ways, both from the **⋯** menu on the Planner. **Import from your university** signs in to a
-supported student portal and brings in your subjects and classes. **Paste a timetable** takes one
-class per line. See [Bring in a timetable](features/schedule.md#bring-in-a-timetable).
+supported student portal and brings in your subjects and classes. **Import a spreadsheet** reads an
+Excel (`.xlsx`) or CSV file, or rows pasted from one, and shows what each row will add before
+importing. See [Bring in a timetable](features/schedule.md#bring-in-a-timetable).
 
 **A class is cancelled this week. Do I delete it?**
 No. Open the class and choose **Cancel a date**: only that date goes, and the rest of the term stays.

@@ -32,8 +32,8 @@ The welcome screen offers three ways in:
    for you. **Type my own** brings back the date fields.
 4. **Your subjects.** Add the subjects you're taking. Credits are optional. Subjects from your portal
    are listed ticked; untick any you don't want. **Add subjects later** skips the step.
-5. **Your timetable.** **Add a class** or **Paste a timetable** (one class per line, see
-   [Paste a timetable](../features/schedule.md#paste-a-timetable)). Classes from your portal are
+5. **Your timetable.** **Add a class** or **Import a spreadsheet** (an Excel or CSV file, see
+   [Import a spreadsheet](../features/schedule.md#import-a-spreadsheet)). Classes from your portal are
    already here.
 6. **Never miss a class.** Choose **Turn on reminders** to get class and deadline reminders on this
    device. Skipped on the web, and when reminders are already on.
