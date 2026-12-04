@@ -32,7 +32,7 @@ receive your Google or Apple account password.
 
 Firebase Analytics is enabled by default. It sends automatic app-usage events and an app-install
 identifier. Planner records are not sent through Analytics. You can turn off **Usage analytics** at
-**Settings → Privacy**. This setting is stored on each device and stops future Analytics collection
+**Settings → About**. This setting is stored on each device and stops future Analytics collection
 from that device; it does not erase information already collected by Google.
 
 ### Reminders

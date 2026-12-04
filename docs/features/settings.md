@@ -19,8 +19,7 @@ On a tablet in landscape or a large window, the page opens beside the list.
 | [Password & email](#password-email) | Your sign-in details |
 | [Account](#account) | Sync status, sign out, or delete your account |
 | [Your data](#your-data) | Export a backup or restore one |
-| [Privacy](#privacy) | Usage analytics |
-| [About](#about) | Version, what's new, updates, support and legal |
+| [About](#about) | Version, what's new, updates, usage analytics, support and legal |
 
 ## Appearance
 
@@ -123,17 +122,15 @@ Leaving, signing out and deleting all leave the device as if the app had just be
 **Export everything** saves a backup file. **Restore from a backup** loads one, merged with what you
 have or replacing it. See [Export and import](../data/export-import.md).
 
-## Privacy
-
-**Usage analytics** turns anonymous usage statistics on or off for this device. See the
-[Privacy Policy](../data/privacy-policy.md).
-
 ## About
 
 The installed version, with **What's new**: the latest changes, and **View update history** for
 every release before it. Below that, this **Documentation**, **Support** for searching issues or
-reporting a bug, the **Privacy Policy**, the **Terms**, and the **Open source licenses** Planner is
-built with.
+reporting a bug, **Usage analytics**, the **Privacy Policy**, the **Terms**, and the **Open source
+licenses** Planner is built with.
+
+**Usage analytics** turns anonymous usage statistics on or off for this device. See the
+[Privacy Policy](../data/privacy-policy.md).
 
 Planner tells you when a new version is ready:
 

@@ -72,7 +72,7 @@ stops so you can retry. See [Settings](features/settings.md).
 
 **Is planner data used for advertising?**
 The app does not include advertising. Firebase usage analytics is on by default and can be turned off
-for a device under **Settings → Privacy**. See the [Privacy Policy](data/privacy-policy.md).
+for a device under **Settings → About**. See the [Privacy Policy](data/privacy-policy.md).
 
 **How do I report a problem?**
 Use the [support tracker](https://support.danplace.tech/p/stu). Search existing issues first, then
