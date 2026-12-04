@@ -54,7 +54,11 @@ The arrow at the top shrinks the full timer back to the bar.
   also says when this block and the whole session end. The card turns green on a break and grey
   while paused.
 - **Android:** an ongoing notification shows the phase, the time left and a bar for the whole
-  session. On Android 16 and later the bar is split into your focus blocks and breaks.
+  session. The bar fills up as you go and moves on to the next block by itself, even while
+  you're in another app. On Android 16 and later the bar is split into your focus blocks and
+  breaks. While paused, the notification says so. If you swipe Planner away from your recent
+  apps, the notification goes away too; open Planner again and your session is where it should
+  be.
 
 The timer keeps time even if the app is closed: come back and it's where it should be. While a
 session is running, Planner keeps your screen on.
