@@ -9,6 +9,10 @@ that device and are not synced to an account. Guest mode works offline, but unin
 clearing its local data, or losing the device can remove the only copy of those records. Use
 [Export everything](../data/export-import.md) to keep a backup.
 
+On the web in Safari on iPhone or iPad, iOS may also delete a site's local data after about two weeks
+without opening it. Planner shows a warning on the Dashboard; **Dismiss** hides it for a week.
+Creating an account is what keeps the data safe from that.
+
 ## Using an account
 
 Sign in with Google or email. Apple sign-in is available on iPhone, iPad, Mac and the web, and a
@@ -37,11 +41,13 @@ in to your account, so never share it with anyone.
 
 ## Signing out or deleting data
 
-**Leave without saving** ends a guest session. It asks first, then deletes everything the guest
-stored on the device. Create an account first if you want to keep it.
+**Leave without saving** ends a guest session. It warns you first and then asks you to type
+**DELETE** before it deletes everything the guest stored on the device. Create an account first if you
+want to keep it.
 
 For a signed-in account, **Sign out** keeps the cloud account, while **Delete my account** removes
-the account and its synced planner records.
+the account and its synced planner records. It also asks you to type **DELETE**, and may ask for your
+password first.
 
 !!! note "Accounts that use Apple sign-in"
     Delete an account that signs in with Apple from the iPhone, iPad, Mac, Windows or Linux app. The

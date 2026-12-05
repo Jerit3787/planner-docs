@@ -111,9 +111,13 @@ without an account there's no password to change.
 ## Account
 
 - **As a guest:** **Create an account to sync** keeps everything you have and starts syncing it.
-  **Leave without saving** deletes the guest data on this device, after asking.
+  **Leave without saving** deletes the guest data on this device after you type **DELETE**.
 - **Signed in:** shows whether your changes have synced. **Sign out** keeps your account and clears
-  this device. **Delete my account** removes the account and its synced data.
+  this device. **Delete my account** removes the account and its synced data after you type
+  **DELETE**.
+
+Typing **DELETE** is the last step before guest data or an account is erased, so one tap can't
+remove the only copy. Account deletion may also ask for your password first.
 
 If the server ever refuses a change, **Changes that couldn't be saved** appears here with a
 **Review** button. Each change can be tried again or discarded; nothing is lost until you discard it.

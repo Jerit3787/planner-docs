@@ -12,6 +12,10 @@ replace what you have. Guest data has no other copy.
 The backup is a dated JSON file. It works offline and in guest mode. It never contains your
 password or any kept university login, but it does contain your study records, so keep it private.
 
+The same file can be imported into the old web app, in **Settings → Data & account → Import**, if
+you ever need to go back. It carries your planner records there too. Attendance, start and end weeks,
+and Planner's own settings are not part of the old app and are not brought across on that route.
+
 ## Restore from a backup
 
 1. Open **Settings → Your data** and choose **Restore from a backup**.

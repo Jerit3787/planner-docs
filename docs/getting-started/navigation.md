@@ -33,6 +33,9 @@ Tap the button you're already on to go back to the top of the list, or, on Plann
 
 Tap **+** at the top of a screen to add something, and tap a row to open its details.
 
+If you change something in a form and then close it — with the close button, Back, or Escape on a
+keyboard — Planner asks before discarding the changes. An unchanged form closes straight away.
+
 ## On a tablet or a wider window
 
 On an iPad, an Android tablet, or a desktop window of medium width, every screen has its own button
