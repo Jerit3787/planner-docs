@@ -49,7 +49,8 @@ A subject can set its own lines. Open the subject, choose **Edit**, and fill in 
   card. You can move or hide it with **Customize dashboard**, like the other cards.
 - **A subject's Attendance tab** shows a bar, the hours missed ("3 h of 42 h missed (7.2%)"), both
   lines, and how many more classes you can miss before each. Below it, **Recent classes** lists every
-  class held so far, newest first, each with its mark.
+  class held so far, newest first, each with its mark. A class you marked ahead of time sits above
+  them under **Upcoming** until it starts.
 - **A class's details** show one line, such as "3 h of 42 h missed". Tap it to open the subject's
   Attendance tab.
 
@@ -82,8 +83,12 @@ Attendance tab.
 | Question mark | Not marked, under **Ask** or **Only what I mark** |
 | Empty circle | Still to come |
 
-Tap the icon to choose a mark, add a note, or clear it. You can mark a future class **Absent** or
-**Excused** ahead of time, for a trip you already know about.
+Tap the icon to choose a mark, add a note, or clear it. Marking a class, clearing its mark, or using
+an after-class notification shows a short message with **Undo**.
+
+You can mark a future class **Absent** or **Excused** ahead of time, for a trip you already know
+about. It waits under **Upcoming** on the subject's Attendance tab and counts toward the lines only
+once the class starts.
 
 ![Tapping a class's icon in the Planner offers Present, Late, Absent, Excused and Add note](../img/phone-attendance-menu.png){ width="260" }
 

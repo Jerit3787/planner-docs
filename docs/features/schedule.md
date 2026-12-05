@@ -15,7 +15,8 @@ together with tasks, tests, events and holidays, by **Day**, **Week** or **Month
   exam period. Tap a day to list its items underneath, with the period and week, such as
   "Lectures · Week 8".
 - **Week** puts deadlines along the top and classes in the grid. A red line marks the time now. The
-  magnifier buttons zoom the hours in and out.
+  magnifier buttons zoom the hours in and out. The grid also follows your device's text size, so
+  larger text stays readable; zoom adds to it rather than replacing it.
 - Tap any class or item to open it.
 
 On a tablet in landscape or a large window, the week view shows all seven days at once.

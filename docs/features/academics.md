@@ -32,6 +32,8 @@ Tap **+** on **Subjects**, or open a subject and choose **Edit**. Enter:
 
 - **Subject name** and **Code**, such as "Data Structures and Algorithms" and "CSC 2103";
 - **Credits**, which weight the subject in your GPA;
+- **Semester**, the term it belongs to. A new subject starts in your active term; editing one keeps
+  its own semester unless you change it;
 - **Grading**: **Graded** for a letter grade that counts toward your GPA, or **Pass / Fail**,
   **Audit** or **Exempted** for one that doesn't;
 - **Final grade**, once you have it. The choices follow **Grading**: **Pass / Fail** for a pass-fail
@@ -41,6 +43,9 @@ Tap **+** on **Subjects**, or open a subject and choose **Edit**. Enter:
   for [attendance](attendance.md#the-warning-and-barring-lines).
 
 Turn on **Archived** to hide a subject from the list while keeping its grade.
+
+**Delete** a subject from its own page. If classes, tasks or quizzes still use its code, a message
+offers **Fix** so you can move or delete what was left behind.
 
 ## Marks and grades
 
@@ -76,9 +81,14 @@ Open a semester for two tabs:
   **Cumulative up to here** CGPA, and every period in the term.
 - **Classes**: each subject in it with its credits and grade.
 
-Choose **Edit** to change it, in two parts: **Details** (name, dates and grading) and **Periods**.
-The dates are checked: a semester can't end before it starts, and it must sit inside its year. A
-year can't end before it starts.
+Choose **Edit** to change it, in two parts: **Details** (name, dates, academic year and grading)
+and **Periods**. The **Academic year** field moves the semester to another existing year, or choose
+**Create one for me**. The dates are checked: a semester can't end before it starts, and it must sit
+inside its year. A year can't end before it starts.
+
+**Delete** on the semester, year or programme page asks first and says what else goes with it: a
+semester takes its subjects, classes, tasks, quizzes and study topics; a year takes its semesters; a
+programme keeps its years and grades, which simply stop being grouped under it.
 
 A semester's **periods** divide it up: lectures, break, revision, exam, holiday, or a **custom**
 period with your own name, such as an orientation week, and its own "classes run" and "counts as a
@@ -124,14 +134,17 @@ semesters.
     the right moment. Leave it unset to use your device's time zone. See
     [Time zones](schedule.md#time-zones).
 
-If you're exempted from a subject under another programme, such as a transfer credit, mark it from
-the subject's details with **Exempt to another programme**. Exemptions can be edited or removed
+If you have more than one programme and you're exempted from a subject under another one, such as a
+transfer credit, mark it from the subject's details with **Exempt to another programme**. The action
+appears only when there is another programme to exempt it to. Exemptions can be edited or removed
 later from that programme's own page.
 
 ### Grading scales and GPA
 
 **Grading** lists your grading scales: each grade, its points and its minimum percentage. A
-semester uses one scale, and your GPA and the **Est. grade** on each subject come from it.
+semester uses one scale, and your GPA and the **Est. grade** on each subject come from it. Open a
+scale to edit or **Delete** it; a deleted scale's semesters and programmes fall back to their next
+scale, and their grades are kept.
 
 As you enter grades, the app works out each semester's GPA and your CGPA.
 

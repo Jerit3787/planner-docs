@@ -44,6 +44,8 @@ On a tablet in landscape or a large window, the selected task opens beside the l
 Open a task and drag its **Progress** slider as you go, in steps of 5%. At 100% the task is
 **Completed**. **Mark done** jumps straight there.
 
+The task's page lists the quizzes that test it under **Tested by**; tap one to open it.
+
 Until a task is done, it stays in **Due soon** on the Dashboard and in [To do](calendar.md#to-do).
 
 If you enter marks, the **Score** can't be more than **Out of**. The form says so and won't save
