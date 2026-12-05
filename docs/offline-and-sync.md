@@ -15,6 +15,9 @@ When you are signed in and online, your planner records sync to your account. Ch
 remain on the device and sync when the connection returns. Sign in to the same account on another
 device to access its synced records there.
 
+If your session is ended elsewhere — for example the account is disabled or its sign-in is revoked —
+Planner signs out on its next check and clears this device, just as signing out yourself does.
+
 ## Internet connection
 
 Offline use does not require a connection for local planner actions. Sign-in, account creation,
