@@ -1614,8 +1614,8 @@ together with tasks, tests, events and holidays, by <strong>Day</strong>, <stron
    there.</li>
 <li>Tick one or more <strong>Days</strong>. A class on Monday and Wednesday at the same time is one class.</li>
 <li>Set <strong>Starts</strong> and <strong>Ends</strong>, and an optional <strong>Location</strong>.</li>
-<li>Under <strong>Repeats</strong>, choose <strong>Weekly</strong>, or <strong>Every 2 weeks</strong> for a class that alternates. See
-   <a href="#alternating-weeks">Alternating weeks</a>.</li>
+<li>Under <strong>Repeats</strong>, choose <strong>Every week</strong>, <strong>Every 2 weeks (Week A)</strong> or
+   <strong>Every 2 weeks (Week B)</strong>. See <a href="#alternating-weeks">Alternating weeks</a>.</li>
 <li><strong>Starts in week</strong> and <strong>Ends after week</strong> limit a class to part of the term, such as a lab that
    begins in Week 3. Leave <strong>Ends after week</strong> at <strong>Semester end</strong> to run to the end of term.</li>
 <li>Choose <strong>Save</strong>.</li>
@@ -1623,6 +1623,8 @@ together with tasks, tests, events and holidays, by <strong>Day</strong>, <stron
 <p>When you pick a start time first, the end time is filled in from your default class length in
 <a href="../settings/#default-lengths">Settings → Default lengths</a>. Change it if this class runs
 longer.</p>
+<p>If a class ends before it starts, it runs past midnight. The form says <strong>Ends next day</strong>, and the
+class's details label the end <strong>End (next day)</strong>.</p>
 <h2 id="class-details">Class details<a class="headerlink" href="#class-details" title="Permanent link">&para;</a></h2>
 <p>Tap a class to see its day, times, location, how it repeats and which weeks it runs. If you track
 <a href="../attendance/">attendance</a>, a line such as "0 h of 42 h missed (0%)" shows how much of the subject
@@ -1645,16 +1647,19 @@ beside the date under <strong>One-off changes</strong>.</p>
 <img alt="The same class on the Week view, outlined and crossed out" src="../../img/phone-planner-week-cancelled.png" width="240" /></p>
 <p>To cancel classes for a public holiday across all your subjects, add a
 <a href="../calendar/#holidays">holiday</a> instead.</p>
-<p><strong>Edit</strong> changes the class for the whole term. <strong>Delete</strong> removes the class after asking.</p>
+<p><strong>Edit</strong> changes the class for the whole term. It stays in the semester it belongs to, even if you
+opened it while another semester is active. <strong>Delete</strong> removes the class after asking.</p>
 <h2 id="alternating-weeks">Alternating weeks<a class="headerlink" href="#alternating-weeks" title="Permanent link">&para;</a></h2>
 <p>For a class that meets every other week:</p>
 <ol>
 <li>Open the semester in <strong>Academics</strong>, choose <strong>Edit</strong>, and on <strong>Periods</strong> set the Week A anchor date:
-   the first day of a Week A.</li>
-<li>Add or edit the class, set <strong>Repeats</strong> to <strong>Every 2 weeks</strong>, and choose <strong>Which week</strong>:
-   <strong>Week A</strong> or <strong>Week B</strong>.</li>
+   the first day of a Week A. The form shows <strong>Today would be Week A</strong> or <strong>Week B</strong> so you can
+   check the anchor.</li>
+<li>Add or edit the class and set <strong>Repeats</strong> to <strong>Every 2 weeks (Week A)</strong> or
+   <strong>Every 2 weeks (Week B)</strong>.</li>
 </ol>
-<p>Weeks A and B then alternate from that date.</p>
+<p>Weeks A and B then alternate from that date. When the semester has an anchor, the Planner's top bar
+shows the current <strong>Week A</strong> or <strong>Week B</strong> chip.</p>
 <h2 id="bring-in-a-timetable">Bring in a timetable<a class="headerlink" href="#bring-in-a-timetable" title="Permanent link">&para;</a></h2>
 <p>The <strong>⋯</strong> menu at the top of the Planner has two ways to add classes in bulk, and one way out:</p>
 <p><img alt="The Planner menu: Export to a calendar, Import from your university, Import a spreadsheet" src="../../img/phone-planner-menu.png" width="240" />
