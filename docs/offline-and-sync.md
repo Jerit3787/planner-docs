@@ -20,6 +20,15 @@ device to access its synced records there.
 Offline use does not require a connection for local planner actions. Sign-in, account creation,
 cross-device sync, and Google Calendar connection do require internet access.
 
+## When sync needs attention
+
+Open **Settings → Account** to see whether changes have reached your account, how many are waiting,
+when it last synced and any error. Choose **Sync now** to drop the current connection and try again.
+
+The same state is visible from every screen. On a tablet, Mac, Windows or Linux, the cloud icon at
+the foot of the navigation rail opens Account; on a phone, a banner above the navigation bar appears
+while sync is working or has failed. Tapping either one opens Account.
+
 ## App and browser storage
 
 The native app keeps its local database in app storage. The web app uses browser storage. If you clear
