@@ -31,6 +31,8 @@ Events show in the Planner on their days and along the top of the week view.
 
 ## Holidays
 
+Deleting an entry shows **Undo** for a few seconds.
+
 A holiday is a day, or several, when **classes will not meet**, such as a public holiday.
 
 ![New holiday: Classes will not meet on these days](../img/phone-holiday-new.png){ width="260" }

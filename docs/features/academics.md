@@ -92,7 +92,8 @@ outside it.
 
 **Delete** on the semester, year or programme page asks first and says what else goes with it: a
 semester takes its subjects, classes, tasks, quizzes and study topics; a year takes its semesters; a
-programme keeps its years and grades, which simply stop being grouped under it.
+programme keeps its years and grades, which simply stop being grouped under it. Every one of these
+deletes, including a subject's, shows **Undo** for a few seconds.
 
 A semester's **periods** divide it up: lectures, break, revision, exam, holiday, or a **custom**
 period with your own name, such as an orientation week, and its own "classes run" and "counts as a

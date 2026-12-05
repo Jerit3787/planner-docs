@@ -25,7 +25,8 @@ and Quizzes), or to **Sort by** something other than subject: **Progress** (leas
 **Topic #**, or **Due date** (topics without a revise-by date last). These show one list without
 subject headings.
 
-Open a topic and drag its progress as you revise. At 100% it's done.
+Open a topic and drag its progress as you revise. At 100% it's done. Deleting a topic shows
+**Undo** for a few seconds; a test linked to it simply stops showing that topic.
 
 ## Link topics to tests
 

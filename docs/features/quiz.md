@@ -22,6 +22,8 @@ Once it's graded, open it, choose **Edit**, and enter the **Score** and what it'
 a score marks the test **Sat**. Scores feed the Dashboard's **Quiz score trend** and, if you give the
 subject [marks categories](academics.md#marks-and-grades), its grade.
 
+Deleting a quiz shows **Undo** for a few seconds.
+
 ## Sat or missed
 
 A test is **Upcoming**, **Sat** or **Missed**:

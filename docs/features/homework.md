@@ -60,7 +60,7 @@ can pick several tasks at once.
 ## Edit or delete
 
 Open the task and choose **Edit** to change it, or **Delete** to remove it. Focus time already logged
-against a deleted task is kept in your totals.
+against a deleted task is kept in your totals. You can undo the delete for a few seconds.
 
 On a Mac, right-click a task in the list for **Mark done** and its other actions.
 

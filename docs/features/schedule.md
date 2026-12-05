@@ -78,7 +78,8 @@ To cancel classes for a public holiday across all your subjects, add a
 [holiday](calendar.md#holidays) instead.
 
 **Edit** changes the class for the whole term. It stays in the semester it belongs to, even if you
-opened it while another semester is active. **Delete** removes the class after asking.
+opened it while another semester is active. **Delete** removes the class after asking; its
+attendance marks go with it, and the message afterwards offers **Undo** for a few seconds.
 
 ## Alternating weeks
 
