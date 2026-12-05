@@ -15,6 +15,9 @@ until you turn them on.
 If you said no to notifications earlier, turn them on for Stutastic Planner in your device's
 settings, then come back.
 
+The first time you sign in on a device, Planner offers to turn reminders on. It asks once: choosing
+**Not now** means Settings is the place to change your mind later.
+
 ## Check that notifications work
 
 At the bottom of **Settings → Reminders**, choose **Send a test notification**. It appears straight
