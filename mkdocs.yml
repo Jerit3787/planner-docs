@@ -66,6 +66,7 @@ nav:
   - Offline & Sync: offline-and-sync.md
   - Your Data:
       - Export & import: data/export-import.md
+      - Recently deleted: data/recently-deleted.md
       - Privacy information: data/privacy-and-terms.md
       - Privacy policy: data/privacy-policy.md
   - FAQ: faq.md

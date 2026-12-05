@@ -128,9 +128,10 @@ Leaving, signing out and deleting all leave the device as if the app had just be
 ## Your data
 
 **Export everything** saves a backup file. **Restore from a backup** loads one: all of it, or only
-the kinds of record you choose, such as just your tasks. **Check for missing subjects** finds items
-still pointing at a subject you deleted, so you can move or delete them. See
-[Export and import](../data/export-import.md).
+the kinds of record you choose, such as just your tasks. **Recently deleted** keeps anything you
+delete for 30 days, so you can restore it. **Check for missing subjects** finds items still pointing
+at a subject you deleted, so you can move or delete them. See
+[Export and import](../data/export-import.md) and [Recently deleted](../data/recently-deleted.md).
 
 ## About
 

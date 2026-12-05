@@ -38,6 +38,9 @@ restores the whole file. It asks you to confirm, because it can't be undone.
 
 Restoring brings back your planner data, not your sign-in. Sign in separately if you want it synced.
 
+A backup also carries your **Recently deleted** list, and you can restore just that kind if you need
+to. See [Recently deleted](recently-deleted.md).
+
 ## Restore on a new device
 
 On a fresh install you can restore before setting anything up:
