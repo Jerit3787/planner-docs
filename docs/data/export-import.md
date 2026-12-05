@@ -48,6 +48,27 @@ Create an account afterwards from **Settings → Account** if you want it synced
 
 **Set up without a backup** goes back to the normal [setup](../getting-started/onboarding.md).
 
+## Missing subjects
+
+Deleting a subject doesn't delete its classes, tasks, quizzes or study topics. They keep the
+subject's code, so they show the code instead of a name and drop out of that subject's totals.
+Focus time logged against it does the same.
+
+To fix them, open **Settings → Your data** and choose **Check for missing subjects**. Everything
+still pointing at a missing subject is grouped under its code:
+
+- **Move to a subject…** moves the whole group to a subject you pick. Classes take that subject's
+  name, and focus time is added to its total.
+- **Delete all** deletes the group's classes (with their attendance), tasks, quizzes and topics.
+  Focus sessions aren't deleted: they keep their total time but stop counting it towards the old code.
+- The **⋯** menu on each item moves or deletes just that one. On a focus session it says **Unlink**.
+
+![Missing subjects: ENG 2100 with a class, two tasks and a focus session, and Move to a subject](../img/phone-missing-subjects.png){ width="260" }
+
+When you delete a subject that's still in use, the app says how many items still use it and offers
+**Fix**, which opens this page. Changing a subject's code moves its classes, tasks and quizzes to the
+new code for you, so nothing is left behind.
+
 ## Move to another device
 
 - **With an account:** sign in on the new device. Everything comes down from your account.
