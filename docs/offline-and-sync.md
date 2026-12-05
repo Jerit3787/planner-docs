@@ -23,6 +23,12 @@ Planner signs out on its next check and clears this device, just as signing out 
 Offline use does not require a connection for local planner actions. Sign-in, account creation,
 cross-device sync, and Google Calendar connection do require internet access.
 
+## Pausing sync
+
+In **Settings → Account**, choose **Pause syncing** to stop this device talking to the server. Everything
+you change stays on the device, and the queue sends when you choose **Resume**. A paused account stays
+paused when you reopen Planner; signing out clears the pause.
+
 ## When sync needs attention
 
 Open **Settings → Account** to see whether changes have reached your account, how many are waiting,
