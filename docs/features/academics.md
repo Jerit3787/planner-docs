@@ -33,12 +33,15 @@ Tap **+** on **Subjects**, or open a subject and choose **Edit**. Enter:
 - **Subject name** and **Code**, such as "Data Structures and Algorithms" and "CSC 2103";
 - **Credits**, which weight the subject in your GPA;
 - **Semester**, the term it belongs to. A new subject starts in your active term; editing one keeps
-  its own semester unless you change it;
+  its own semester unless you change it. Moving it takes its classes, tasks, quizzes and study topics
+  along, but not into a semester that already has a subject with the same code. Semesters with the
+  same name show their year;
 - **Grading**: **Graded** for a letter grade that counts toward your GPA, or **Pass / Fail**,
   **Audit** or **Exempted** for one that doesn't;
 - **Final grade**, once you have it. The choices follow **Grading**: **Pass / Fail** for a pass-fail
   subject, no final grade for **Audit** or **Exempted**, and the grades from that semester's own
-  scale for a graded subject;
+  scale for a graded subject. A grade that isn't in that scale shows as **(not in this scale)** and is
+  kept until you choose another;
 - optionally the **Teacher** and **Section**, and your own **Warn at %** and **Barred at %** lines
   for [attendance](attendance.md#the-warning-and-barring-lines).
 
@@ -82,9 +85,10 @@ Open a semester for two tabs:
 - **Classes**: each subject in it with its credits and grade.
 
 Choose **Edit** to change it, in two parts: **Details** (name, dates, academic year and grading)
-and **Periods**. The **Academic year** field moves the semester to another existing year, or choose
-**Create one for me**. The dates are checked: a semester can't end before it starts, and it must sit
-inside its year. A year can't end before it starts.
+and **Periods**. The **Academic year** field moves the semester to another existing year; years with
+the same name show their programme. A new semester can also choose **Create one for me**. The dates are checked: a semester can't end before it starts, and it must sit
+inside its year. A year can't end before it starts, or be shortened so one of its semesters falls
+outside it.
 
 **Delete** on the semester, year or programme page asks first and says what else goes with it: a
 semester takes its subjects, classes, tasks, quizzes and study topics; a year takes its semesters; a
