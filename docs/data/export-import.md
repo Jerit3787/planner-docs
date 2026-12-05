@@ -15,6 +15,8 @@ password or any kept university login, but it does contain your study records, s
 The same file can be imported into the old web app, in **Settings → Data & account → Import**, if
 you ever need to go back. It carries your planner records there too. Attendance, start and end weeks,
 and Planner's own settings are not part of the old app and are not brought across on that route.
+Task and quiz times keep the timezone of the device you exported from, so they show at the same
+times in the old app even if that device's timezone differs from your programme's.
 
 ## Restore from a backup
 
