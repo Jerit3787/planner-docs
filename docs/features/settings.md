@@ -99,6 +99,10 @@ login isn't available on the web. See [Import from your university](university-i
 - **Exam sessions** are named start times, such as "Morning, 9:00 AM", to pick from when you schedule
   an exam. Choose **Add** to add one.
 
+There's no Save button: a length is saved when you press Done, tap elsewhere or go back, and a session
+as soon as you add or remove it. A length that isn't a number of minutes shows a message under the
+field and isn't saved; the last one you saved stays in use.
+
 ## Password & email
 
 Change the password or email address you sign in with. It shows only when you're signed in;

@@ -115,4 +115,8 @@ Go to **Settings → Attendance** to:
 - choose the **Alerts**: Quiet, Nudge or Before class;
 - choose how you **mark**: Assume present, Ask or Only what I mark.
 
+Changes are saved as you make them; there's no Save button. A line is saved when you press Done, tap
+elsewhere or go back. If a line isn't between 0 and 100, or the warning isn't below the barring line,
+a message shows under the field and your previous lines stay in use until you fix it.
+
 Your marks sync to your other devices and are included in backups.
