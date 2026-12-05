@@ -61,6 +61,7 @@ still pointing at a missing subject is grouped under its code:
   name, and focus time is added to its total.
 - **Delete all** deletes the group's classes (with their attendance), tasks, quizzes and topics.
   Focus sessions aren't deleted: they keep their total time but stop counting it towards the old code.
+  A group with only focus time says **Unlink all** instead.
 - The **⋯** menu on each item moves or deletes just that one. On a focus session it says **Unlink**.
 
 ![Missing subjects: ENG 2100 with a class, two tasks and a focus session, and Move to a subject](../img/phone-missing-subjects.png){ width="260" }
