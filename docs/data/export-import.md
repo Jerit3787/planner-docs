@@ -16,10 +16,19 @@ password or any kept university login, but it does contain your study records, s
 
 1. Open **Settings → Your data** and choose **Restore from a backup**.
 2. Pick the file. Backups from this app and from the old web app both work.
-3. Choose how to apply it:
-    - **Merge** keeps what you have and adds or updates what's in the file.
-    - **Replace** deletes your current planner data first, then restores the file. It asks you to
-      confirm, because it can't be undone.
+3. Choose what to restore. Each kind of record in the file is listed with how many there are and
+   how many you already have. Use **Select all** or **Select none**, then tick what you want.
+4. Choose **Restore**. Anything you already have that the file also has is updated; nothing else
+   is touched.
+
+Some records need others: a class belongs to a subject, and a subject to a semester. If you tick
+classes and their subjects aren't on this device yet, the subjects are ticked for you and say
+**Needed by classes**. If you already have them, they're left alone.
+
+![Choose what to restore: Tasks ticked, with Subjects and Academic structure needed by them](../img/phone-restore-choose.png){ width="260" }
+
+**Replace** appears when everything is ticked. It deletes your current planner data first, then
+restores the whole file. It asks you to confirm, because it can't be undone.
 
 Restoring brings back your planner data, not your sign-in. Sign in separately if you want it synced.
 

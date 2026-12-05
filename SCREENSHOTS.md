@@ -60,6 +60,6 @@ Change `TODAY` in the script to move the whole semester around a different captu
 | `phone-focus-plan`, `-settings`, `-ready`, `-running`, `-timer`, `-lockscreen` (JPEG), `-whats-next` | Focus sessions |
 | `phone-settings-reminders` | Reminders |
 | `phone-settings`, `phone-settings-more`, `phone-settings-appearance`, `phone-settings-appearance-dark`, `phone-settings-google-calendar` | Settings |
-| `phone-restore-backup` | Export and import |
+| `phone-restore-backup`, `phone-restore-choose` | Export and import |
 
 Not captured: the Mac menu bar and the Linux tray are described in words only.

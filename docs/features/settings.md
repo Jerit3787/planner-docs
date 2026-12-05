@@ -119,8 +119,8 @@ Leaving, signing out and deleting all leave the device as if the app had just be
 
 ## Your data
 
-**Export everything** saves a backup file. **Restore from a backup** loads one, merged with what you
-have or replacing it. See [Export and import](../data/export-import.md).
+**Export everything** saves a backup file. **Restore from a backup** loads one: all of it, or only
+the kinds of record you choose, such as just your tasks. See [Export and import](../data/export-import.md).
 
 ## About
 
