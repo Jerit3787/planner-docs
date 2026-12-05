@@ -35,11 +35,14 @@ having one yet doesn't break it.
 ## Coming from the old Planner?
 
 If you used the old Planner at `planner.danplace.tech` and you're signed in, the Dashboard shows a
-card telling you how to bring that data across. It also appears when this account already has data; it then says **Your old
-Planner data can still come across** and shows how many semesters and subjects are here.
+card telling you how to bring that data across. Once the old app offers the move, it also appears
+when this account already has data; it then says **Your old Planner data can still come across** and
+shows how many semesters and subjects are here.
 
-Open the old app and choose **Move to the new Planner**. Moving again updates what you moved before
-and keeps items you made only here. **Restore a file** on **Settings → Your data** is the alternative.
+Once the old app offers **Move to the new Planner**, the card tells you to choose it there. Moving
+again updates what you moved before, keeps items you made only here, and brings the old app's settings
+across. Until then, the card shows how to export your data from the old app and use **Restore a file**
+on **Settings → Your data**.
 You can dismiss the card on this device.
 
 ## Add from the Dashboard

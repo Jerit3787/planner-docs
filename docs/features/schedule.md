@@ -84,14 +84,15 @@ opened it while another semester is active. **Delete** removes the class after a
 
 For a class that meets every other week:
 
-1. Open the semester in **Academics**, choose **Edit**, and on **Periods** set the Week A anchor date:
-   the first day of a Week A. The form shows **Today would be Week A** or **Week B** so you can
-   check the anchor.
-2. Add or edit the class and set **Repeats** to **Every 2 weeks (Week A)** or
+1. Add or edit the class and set **Repeats** to **Every 2 weeks (Week A)** or
    **Every 2 weeks (Week B)**.
+2. Check which week is which. Without an anchor date, the semester's first week is Week A. If your
+   university counts differently, open the semester in **Academics**, choose **Edit**, and on
+   **Periods** set the Week A anchor date: the first day of a Week A. The form shows which week today
+   is, so you can check it.
 
-Weeks A and B then alternate from that date. When the semester has an anchor, the Planner's top bar
-shows the current **Week A** or **Week B** chip.
+While any class in the semester alternates, the Planner's top bar shows the current **Week A** or
+**Week B** chip. Exported calendar files, Google Calendar and class reminders skip the other week too.
 
 ## Bring in a timetable
 

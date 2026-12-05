@@ -26,11 +26,12 @@ subject [marks categories](academics.md#marks-and-grades), its grade.
 
 A test is **Upcoming**, **Sat** or **Missed**:
 
-- Open a test and choose **Mark sat** or **Mark missed**.
+- Open a test and choose **Mark sat**. **Mark missed** appears once the test's day has come.
 - Entering a score marks it **Sat** for you.
 - If its day passes with no answer, it shows **Past: sat or missed?** and waits under **Past**. It is
   never marked completed just because the date passed.
-- You can change the answer later from the same menu.
+- A missed test also sits under **Past**, never under **Overdue**.
+- You can change the answer later from the same menu, or choose **Clear answer** to undo it.
 
 ## The list
 

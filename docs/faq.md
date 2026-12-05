@@ -44,8 +44,8 @@ No. Open the class and choose **Cancel a date**: only that date goes, and the re
 [holiday](features/calendar.md#holidays).
 
 **My class alternates weeks. How do I add it?**
-Set the semester's Week A anchor date, then set the class to repeat **Every 2 weeks** in Week A or
-Week B. See [Alternating weeks](features/schedule.md#alternating-weeks).
+Set the class to repeat **Every 2 weeks** in Week A or Week B. The semester's first week is Week A
+unless you set a different Week A anchor date on the semester. See [Alternating weeks](features/schedule.md#alternating-weeks).
 
 **Why does my GPA have a "~" in front?**
 Some subjects in it don't have a final grade yet, so it's an estimate. See
