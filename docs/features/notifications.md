@@ -15,6 +15,12 @@ until you turn them on.
 If you said no to notifications earlier, turn them on for Stutastic Planner in your device's
 settings, then come back.
 
+## Check that notifications work
+
+At the bottom of **Settings → Reminders**, choose **Send a test notification**. It appears straight
+away, so you can check that notifications are allowed and see how your device shows them before
+relying on a real reminder.
+
 ## What you're reminded about
 
 | Reminder | When |
