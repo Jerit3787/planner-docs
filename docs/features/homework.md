@@ -14,7 +14,7 @@ belongs to a subject, can have a due date, and has a progress bar you move as yo
 2. Enter a **Title** and choose the **Subject**.
 3. Set **Due** if it has a deadline. Leave it at **No due date** for work without one.
 4. **Time** is **End of the day** unless you pick a time, for a submission that closes at 5 PM, for
-   example.
+   example. A custom end must be after the start; a task cannot run past midnight.
 5. Choose **Save**.
 
 ## The list
@@ -45,6 +45,9 @@ Open a task and drag its **Progress** slider as you go, in steps of 5%. At 100% 
 **Completed**. **Mark done** jumps straight there.
 
 Until a task is done, it stays in **Due soon** on the Dashboard and in [To do](calendar.md#to-do).
+
+If you enter marks, the **Score** can't be more than **Out of**. The form says so and won't save
+until it is corrected.
 
 ## Work on it
 

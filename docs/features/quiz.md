@@ -12,25 +12,32 @@ afterwards, your score.
 2. Leave **Quiz or test** selected. Enter a **Title**, such as "Quiz 3: Trees", and choose the
    **Subject**.
 3. Set the **Date**, and a start and end time if you know them. Pick a start time and the end is
-   filled in from your default class length.
+   filled in from your default class length. A custom end must be after the start; a test set
+   during a class follows that class's times.
 4. Under **Topics covered**, tick the [study topics](study.md) it tests. Only the subject's own
    topics are listed.
 5. Choose **Save**.
 
-Once it's graded, open it, choose **Edit**, and enter the **Score** and what it's **Out of**. Scores
-feed the Dashboard's **Quiz score trend** and, if you give the subject
-[marks categories](academics.md#marks-and-grades), its grade.
+Once it's graded, open it, choose **Edit**, and enter the **Score** and what it's **Out of**. Entering
+a score marks the test **Sat**. Scores feed the Dashboard's **Quiz score trend** and, if you give the
+subject [marks categories](academics.md#marks-and-grades), its grade.
 
-!!! tip "No need to close it yourself"
-    Once a quiz's date has passed, it shows as completed, with or without a score. Add the score
-    whenever it comes back.
+## Sat or missed
+
+A test is **Upcoming**, **Sat** or **Missed**:
+
+- Open a test and choose **Mark sat** or **Mark missed**.
+- Entering a score marks it **Sat** for you.
+- If its day passes with no answer, it shows **Past: sat or missed?** and waits under **Past**. It is
+  never marked completed just because the date passed.
+- You can change the answer later from the same menu.
 
 ## The list
 
 Quizzes are grouped by date: **Today**, **Tomorrow**, **This week**, **Next week**, **Later** and
-**No date**. A quiz can't be overdue: once its day has passed it moves to **Completed**. Tap the filter button at
-the top of the list to show only one **Subject** (shared with To do, Tasks and Study), or to
-**Sort by** **Date**, **Subject** or **Type**, which puts **Final Exam** above every other **Quiz**.
+**No date**, with an unanswered past test under **Past**. Tap the filter button at the top of the
+list to show only one **Subject** (shared with To do, Tasks and Study), or to **Sort by** **Date**,
+**Subject** or **Type**, which puts **Final Exam** above every other **Quiz**.
 
 ## Add a final exam
 

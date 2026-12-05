@@ -33,8 +33,8 @@ Tap **+** and choose **Add class**. The same menu adds a task, test, study topic
    there.
 2. Tick one or more **Days**. A class on Monday and Wednesday at the same time is one class.
 3. Set **Starts** and **Ends**, and an optional **Location**.
-4. Under **Repeats**, choose **Weekly**, or **Every 2 weeks** for a class that alternates. See
-   [Alternating weeks](#alternating-weeks).
+4. Under **Repeats**, choose **Every week**, **Every 2 weeks (Week A)** or
+   **Every 2 weeks (Week B)**. See [Alternating weeks](#alternating-weeks).
 5. **Starts in week** and **Ends after week** limit a class to part of the term, such as a lab that
    begins in Week 3. Leave **Ends after week** at **Semester end** to run to the end of term.
 6. Choose **Save**.
@@ -42,6 +42,9 @@ Tap **+** and choose **Add class**. The same menu adds a task, test, study topic
 When you pick a start time first, the end time is filled in from your default class length in
 [Settings → Default lengths](settings.md#default-lengths). Change it if this class runs
 longer.
+
+If a class ends before it starts, it runs past midnight. The form says **Ends next day**, and the
+class's details label the end **End (next day)**.
 
 ## Class details
 
@@ -73,18 +76,21 @@ beside the date under **One-off changes**.
 To cancel classes for a public holiday across all your subjects, add a
 [holiday](calendar.md#holidays) instead.
 
-**Edit** changes the class for the whole term. **Delete** removes the class after asking.
+**Edit** changes the class for the whole term. It stays in the semester it belongs to, even if you
+opened it while another semester is active. **Delete** removes the class after asking.
 
 ## Alternating weeks
 
 For a class that meets every other week:
 
 1. Open the semester in **Academics**, choose **Edit**, and on **Periods** set the Week A anchor date:
-   the first day of a Week A.
-2. Add or edit the class, set **Repeats** to **Every 2 weeks**, and choose **Which week**:
-   **Week A** or **Week B**.
+   the first day of a Week A. The form shows **Today would be Week A** or **Week B** so you can
+   check the anchor.
+2. Add or edit the class and set **Repeats** to **Every 2 weeks (Week A)** or
+   **Every 2 weeks (Week B)**.
 
-Weeks A and B then alternate from that date.
+Weeks A and B then alternate from that date. When the semester has an anchor, the Planner's top bar
+shows the current **Week A** or **Week B** chip.
 
 ## Bring in a timetable
 

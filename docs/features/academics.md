@@ -34,7 +34,9 @@ Tap **+** on **Subjects**, or open a subject and choose **Edit**. Enter:
 - **Credits**, which weight the subject in your GPA;
 - **Grading**: **Graded** for a letter grade that counts toward your GPA, or **Pass / Fail**,
   **Audit** or **Exempted** for one that doesn't;
-- **Final grade**, once you have it;
+- **Final grade**, once you have it. The choices follow **Grading**: **Pass / Fail** for a pass-fail
+  subject, no final grade for **Audit** or **Exempted**, and the grades from that semester's own
+  scale for a graded subject;
 - optionally the **Teacher** and **Section**, and your own **Warn at %** and **Barred at %** lines
   for [attendance](attendance.md#the-warning-and-barring-lines).
 
@@ -75,6 +77,8 @@ Open a semester for two tabs:
 - **Classes**: each subject in it with its credits and grade.
 
 Choose **Edit** to change it, in two parts: **Details** (name, dates and grading) and **Periods**.
+The dates are checked: a semester can't end before it starts, and it must sit inside its year. A
+year can't end before it starts.
 
 A semester's **periods** divide it up: lectures, break, revision, exam, holiday, or a **custom**
 period with your own name, such as an orientation week, and its own "classes run" and "counts as a

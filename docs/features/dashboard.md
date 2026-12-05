@@ -32,6 +32,16 @@ having one yet doesn't break it.
     **Add a semester** button. Cards fill in as you use the app: the test trend, for example,
     says **No graded quizzes yet.** until a quiz has a score.
 
+## Coming from the old Planner?
+
+If you used the old Planner at `planner.danplace.tech` and you're signed in, the Dashboard shows a
+card telling you how to bring that data across. It also appears when this account already has data; it then says **Your old
+Planner data can still come across** and shows how many semesters and subjects are here.
+
+Open the old app and choose **Move to the new Planner**. Moving again updates what you moved before
+and keeps items you made only here. **Restore a file** on **Settings → Your data** is the alternative.
+You can dismiss the card on this device.
+
 ## Add from the Dashboard
 
 Tap **+** at the top to add a class, task, test, topic, event or holiday without leaving the screen.
