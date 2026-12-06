@@ -14,7 +14,8 @@ That restores the item immediately; this list is for when you notice later.
 
 ## Restore an item
 
-Choose **Restore** beside it. The item comes back with everything that was
+Each item is listed by its own name — the task's title, the subject's name — with what kind of item
+it is and when it was deleted. Choose **Restore** beside it. The item comes back with everything that was
 deleted with it — for example, deleting a semester and restoring it brings
 back its subjects, classes, tasks and quizzes. If the item's subject or
 semester was also deleted permanently, the item returns as a missing subject;
@@ -23,6 +24,15 @@ it.
 
 The app says **Restored** when it is back. It reappears in its usual list and
 counts in your totals again.
+
+Restoring puts back what the delete removed, and nothing you've changed since.
+For example, if you deleted a grading scale and later gave a semester a
+different one, restoring the old scale leaves that semester on the one you
+chose.
+
+If you restore something whose semester, year or programme is still in the
+list (deleted after it), the message says so: restore that too and the item
+shows up again.
 
 ## Delete it for good
 

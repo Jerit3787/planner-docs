@@ -40,7 +40,12 @@ when missing that class would take you past a line.
     Reminders are scheduled two weeks ahead. Open the app at least that often so it can schedule the
     next two weeks.
 
-Turning **Remind me** off cancels every reminder already scheduled on the device.
+    Signed in on Android, reminders past those two weeks are also sent from your account, so they
+    keep arriving even if you don't open the app. iPhone, iPad and Mac don't get these yet.
+
+Turning **Remind me** off cancels every reminder already scheduled on the device. Reminders are set
+per device: turning them off on one device stops them there, including those sent from your
+account, while your other devices keep theirs.
 
 ## By platform
 

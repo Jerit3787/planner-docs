@@ -29,6 +29,9 @@ In **Settings → Account**, choose **Pause syncing** to stop this device talkin
 you change stays on the device, and the queue sends when you choose **Resume**. A paused account stays
 paused when you reopen Planner; signing out clears the pause.
 
+You can't sign out while changes are waiting to send, so they aren't lost. If sync is paused, choose
+**Resume** first and let them finish.
+
 ## When sync needs attention
 
 Open **Settings → Account** to see whether changes have reached your account, how many are waiting,
