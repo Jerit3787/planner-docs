@@ -18,9 +18,12 @@ allow notifications in your device settings. Reminders are stored on that device
 an account. See [Reminders](features/notifications.md).
 
 **My reminders stopped.**
-Reminders are scheduled two weeks ahead; open the app to schedule the next two weeks. Check that
-notifications are still allowed for Stutastic Planner in your device's settings. On Linux, Planner
-must be running.
+Check that notifications are still allowed for Stutastic Planner in your device's settings, and that
+**Settings → Reminders → Remind me** is on for this device. As a guest, or on Windows or Linux,
+reminders are scheduled two weeks ahead, so open the app to schedule the next two weeks; on Linux,
+Planner must also be running. Signed in on iPhone, iPad, Mac or Android, opening the app also
+catches up straight away if your device has been holding off in Low Power Mode or battery saving.
+See [Reminders](features/notifications.md).
 
 **How do I connect Google Calendar?**
 Sign in to Stutastic Planner, then open **Settings → Google Calendar** and choose **Connect Google

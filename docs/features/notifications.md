@@ -36,12 +36,22 @@ Cancelled classes, moved classes and holidays are taken into account. With
 [attendance alerts](attendance.md#alerts) set to **Before class**, a class reminder also tells you
 when missing that class would take you past a line.
 
-!!! warning "Open the app every two weeks"
-    Reminders are scheduled two weeks ahead. Open the app at least that often so it can schedule the
-    next two weeks.
+## Reminders you don't have to open the app for
 
-    Signed in on Android, reminders past those two weeks are also sent from your account, so they
-    keep arriving even if you don't open the app. iPhone, iPad and Mac don't get these yet.
+Each device schedules its reminders two weeks ahead. Signed in on iPhone, iPad, Mac or Android,
+two more things happen without you opening the app:
+
+- **Past two weeks:** reminders further ahead are sent from your account, so they keep arriving.
+- **After a change:** when you change your timetable, tasks, tests or reminder settings on one
+  device, your other devices pick up the change and reschedule their reminders, usually within a
+  few minutes.
+
+Your device decides when it can do this. With Low Power Mode or battery saving on, it can take
+longer; opening the app always catches up straight away.
+
+!!! warning "As a guest, or on Windows or Linux"
+    These devices only have the two weeks they scheduled themselves. Open the app at least every
+    two weeks so it can schedule the next two.
 
 Turning **Remind me** off cancels every reminder already scheduled on the device. Reminders are set
 per device: turning them off on one device stops them there, including those sent from your
