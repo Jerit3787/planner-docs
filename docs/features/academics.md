@@ -76,8 +76,17 @@ When the subject's final grade is set, its final exam's score is worked out from
 
 ## Academics
 
-**Academics** has four tabs: **Semesters**, **Years**, **Programmes** and **Grading**. The top shows
-your **Cumulative GPA** and the credits you've **Fulfilled**.
+**Academics** has two tabs:
+
+- **Terms** opens with four figures: your **CGPA**, **Credits fulfilled** (out of what your
+  programme requires, with a bar), credits **Attempted · earned**, and your **Grade points**. Below
+  them, each year is a heading with that year's GPA, newest first, and its semesters underneath with
+  their dates, GPA and credits. Tap a year's heading to open the year. Archived semesters are folded
+  into **Archived** at the bottom; tap it to show them.
+- **Programme** shows your programme's credit progress, its **Grading scale**, **Time zone** and
+  **Exemptions**, then any **Other programmes**, then your **Grading scales**.
+
+**+** at the top adds a semester, a year, a programme or a grading scale.
 
 ![Academics: cumulative GPA, credits fulfilled, and the semesters](../img/phone-academics.png){ width="240" }
 ![A semester's Overview: GPA, credits, the scale, where you are in the term, and its periods](../img/phone-semester-detail.png){ width="240" }
@@ -157,19 +166,20 @@ exemptions, with **Edit** and **Delete**. Tap an exemption to edit it, or choose
 
 ### Grading scales and GPA
 
-**Grading** lists your grading scales: each grade, its points and its minimum percentage. A
+**Programme → Grading scales** lists your grading scales: each grade, its points and its minimum percentage. A
 semester uses one scale, and your GPA and the **Est. grade** on each subject come from it. Open a
 scale to edit or **Delete** it; a deleted scale's semesters and programmes fall back to their next
 scale, and their grades are kept.
 
-As you enter grades, the app works out each semester's GPA and your CGPA. The card at the top of
-**Semesters** shows your CGPA with the figures behind it: total, attempted and earned credits, your
+As you enter grades, the app works out each semester's GPA and your CGPA. The figures at the top of
+**Terms** show your CGPA with what's behind it: attempted and earned credits with the total, your
 cumulative grade points, and the credits in your study plan including exemptions, with how many
 you've fulfilled. Secondary semesters never count towards it.
 
-With more than one programme, the card follows the programme of your active semester. To pin it
-to another, open **Programmes** and choose it under **CGPA and credits follow**; **Automatic**
-goes back to following the active semester. The choice is kept on this device.
+With more than one programme, Academics shows the programme of your active semester. To look at
+another, choose it from the switcher next to **Academics** at the top: the semesters and the figures
+both follow it. **Automatic** goes back to following the active semester. The choice is kept on this
+device.
 
 A scale's **Scale type** (**University** or **Secondary**) describes the scale. It's a semester
 set to Secondary, not its scale, that keeps that semester out of your CGPA.

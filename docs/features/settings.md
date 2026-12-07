@@ -20,7 +20,6 @@ On a tablet in landscape or a large window, the page opens beside the list.
 | [Password & email](#password-email) | Your sign-in details |
 | [Account](#account) | Sync status, sign out, or delete your account |
 | [Your data](#your-data) | Export a backup, restore one, or fix missing subjects |
-| [Help](#help) | This documentation, support, privacy and terms |
 | [About](#about) | Version, what's new, updates, usage analytics, support and legal |
 
 ## Appearance
@@ -100,10 +99,10 @@ login isn't available on the web. See [Import from your university](university-i
 - **Default exam length (minutes)** does the same for a final exam.
 - **Exam sessions** are named start times, such as "Morning, 9:00 AM", to pick from when you schedule
   an exam. A new account starts with **Morning** at 9:00 AM and **Evening** at 2:30 PM. Choose
-  **Add** to add one.
+  **Add** to add one, or tap a session to rename it or change its time.
 
 There's no Save button: a length is saved when you press Done, tap elsewhere or go back, and a session
-as soon as you add or remove it. A length that isn't a number of minutes shows a message under the
+as soon as you add, change or remove it. A length that isn't a number of minutes shows a message under the
 field and isn't saved; the last one you saved stays in use.
 
 ## Password & email
@@ -139,11 +138,6 @@ the kinds of record you choose, such as just your tasks. **Recently deleted** ke
 delete for 30 days, so you can restore it. **Check for missing subjects** finds items still pointing
 at a subject you deleted, so you can move or delete them. See
 [Export and import](../data/export-import.md) and [Recently deleted](../data/recently-deleted.md).
-
-## Help
-
-Opens this **Documentation**, **Support** for searching issues or reporting a bug, the **Privacy
-policy** and the **Terms**.
 
 ## About
 

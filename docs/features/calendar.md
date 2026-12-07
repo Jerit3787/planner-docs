@@ -9,7 +9,8 @@ the Agenda.)
 
 - Tap the filter button at the top to show only one subject. The filter is shared with Tasks, Study
   and Quizzes.
-- Each row shows its subject and how long is left, such as **Tomorrow** or **In 3 days**; overdue
+- Each row leads with its subject's colour, as every other list does, and shows its subject and
+  how long is left, such as **Tomorrow** or **In 3 days**; overdue
   work shows how late it is in red.
 - Tap a row to open it. Finished work drops off the list, and so does a quiz or exam once its day
   has passed: you sit it or miss it, so it's never overdue.
