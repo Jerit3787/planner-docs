@@ -6,7 +6,8 @@ your current semester, and gathers the numbers you'd otherwise look up across se
 ![The Dashboard on iPhone: stats, an attendance warning, today's classes and what's due](../img/phone-dashboard.png){ width="260" }
 ![Further down: the quiz score trend and focus suggestions](../img/phone-dashboard-trends.png){ width="260" }
 
-The gear at the top right opens [Settings](settings.md).
+At the top, Planner greets you by name with today's date; set your name in
+**Settings → Account**. The gear at the top right opens [Settings](settings.md).
 
 ## The cards
 

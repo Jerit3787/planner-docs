@@ -29,7 +29,9 @@ The welcome screen offers three ways in:
 3. **Your semester.** Enter a semester name and its start and end dates. A programme name is
    optional. If your university publishes its academic calendar (IIUM does), pick the semester from
    it instead: its dates and periods (lectures, mid-semester break, revision, exams) are filled in
-   for you. **Type my own** brings back the date fields.
+   for you. **Type my own** brings back the date fields. Under **Academic year**, name the year
+   (it starts as **Year 1**) and, if you like, give its start and end dates; left empty, the year
+   takes the semester's dates. The year has to hold the semester.
 4. **Your subjects.** Add the subjects you're taking. Credits are optional. Subjects from your portal
    are listed ticked; untick any you don't want. **Add subjects later** skips the step.
 5. **Your timetable.** **Add a class** or **Import a spreadsheet** (an Excel or CSV file, see
@@ -41,7 +43,8 @@ The welcome screen offers three ways in:
 8. **Keep your semester safe.** Create an account to sync across devices (Google, email, or Apple on
    Apple devices and the web), or choose **Not now, keep it on this device** to carry on as a guest.
    On Windows and Linux, **Continue in your browser** creates the account on the Planner website.
-   See [Guest mode vs. an account](guest-vs-account.md).
+   **Your name (optional)** is what the Dashboard greets you by; change it later in
+   **Settings → Account**. See [Guest mode vs. an account](guest-vs-account.md).
 
 Nothing from your portal is saved until you continue from **Your subjects**.
 

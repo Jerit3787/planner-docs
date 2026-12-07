@@ -6,8 +6,11 @@ against the right subject and you can tick things off as you finish them.
 
 ## Start a session
 
-**On one thing:** open a task, topic or test and choose **Start Pomodoro** (**Focus with
-Pomodoro** on a test). The timer starts straight away on it.
+**On one thing:** open a task, topic or test and choose **Start Pomodoro**. The list below opens
+with it already ticked; tick anything else you want, then carry on. If a session is already
+running, it's added to that session's list instead, and your breaks and settings stay as they
+are. A test with revision topics linked to it becomes those topics in your list, each with its
+own turn.
 
 **On a list of things:** tap the timer button at the top of **Tasks**, **Study** or **Quizzes**, or
 press ⇧⌘F (Ctrl+Shift+F). Then three short steps:
@@ -60,6 +63,11 @@ The arrow at the top shrinks the full timer back to the bar.
   breaks. Use its **Pause** and **Resume** buttons without opening Planner; while paused, the
   notification says so. If you swipe Planner away from your recent apps, the notification goes
   away too; open Planner again and your session is where it should be.
+
+**When a phase changes:** Planner tells you when a break starts, when it's time to focus again,
+and when the session is done. While Planner is open that's a short message at the bottom of the
+screen; while you're in another app, or Planner is in the background, it's a notification. On
+iPhone this comes even while Planner is in the background.
 
 The timer keeps time even if the app is closed: come back and it's where it should be. While a
 session is running, Planner keeps your screen on.

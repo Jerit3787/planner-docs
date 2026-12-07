@@ -46,7 +46,10 @@ Tap **+** on **Subjects**, or open a subject and choose **Edit**. Enter:
   scale for a graded subject. A grade that isn't in that scale shows as **(not in this scale)** and is
   kept until you choose another;
 - optionally the **Teacher** and **Section**, and your own **Warn at %** and **Barred at %** lines
-  for [attendance](attendance.md#the-warning-and-barring-lines).
+  for [attendance](attendance.md#the-warning-and-barring-lines);
+- a **Colour**: tap one of the swatches, or type any hex colour, such as `#1A2B3C`, under **Custom
+  colour**. A new subject starts on a colour no other subject in its term uses, and **Also used by**
+  names any subject in the same term that already has the colour you picked.
 
 Turn on **Archived** to hide a subject from the list while keeping its grade.
 
@@ -159,7 +162,17 @@ semester uses one scale, and your GPA and the **Est. grade** on each subject com
 scale to edit or **Delete** it; a deleted scale's semesters and programmes fall back to their next
 scale, and their grades are kept.
 
-As you enter grades, the app works out each semester's GPA and your CGPA.
+As you enter grades, the app works out each semester's GPA and your CGPA. The card at the top of
+**Semesters** shows your CGPA with the figures behind it: total, attempted and earned credits, your
+cumulative grade points, and the credits in your study plan including exemptions, with how many
+you've fulfilled. Secondary semesters never count towards it.
+
+With more than one programme, the card follows the programme of your active semester. To pin it
+to another, open **Programmes** and choose it under **CGPA and credits follow**; **Automatic**
+goes back to following the active semester. The choice is kept on this device.
+
+A scale's **Scale type** (**University** or **Secondary**) describes the scale. It's a semester
+set to Secondary, not its scale, that keeps that semester out of your CGPA.
 
 !!! note "\"~\" means an estimate"
     A GPA shown with a leading `~`, such as `~3.81`, still includes subjects without a final grade,

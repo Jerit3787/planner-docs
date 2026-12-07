@@ -24,7 +24,10 @@ The bar at the bottom has four buttons: **Dashboard**, **Planner**, **Coursework
 - **Coursework** has a row of tabs along the top: **To do**, **Tasks**, **Study**, **Quizzes** and
   **Subjects**. Tap a tab, or swipe left and right, to move between them. Each tab keeps its place
   while you're away.
-- **Settings** is the gear at the top right of the Dashboard.
+- **Coursework** wears a number for what's still outstanding: unfinished tasks plus tests you
+  haven't sat yet in your current semester. On a tablet or desktop, **To do** and **Quizzes** each
+  show their own.
+- **Settings** is the gear at the top right of the Dashboard. **Help** is inside Settings.
 
 ![Coursework on a phone: the To do, Tasks, Study, Quizzes and Subjects tabs along the top, and the four buttons along the bottom](../img/phone-todo.png){ width="260" }
 
