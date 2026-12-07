@@ -16,13 +16,18 @@ you are for each test. Tasks are for work you hand in; topics are for what you n
 
 ## The list
 
-Topics are grouped by subject. Each row shows its topic number, a progress bar, and a chip for every
-test it's linked to, such as **Midterm test** or **Final Exam**. Finished topics are struck through
-with a green tick.
+Topics are grouped by subject. Each row shows the subject's colour and icon, its topic number, a
+progress bar, and a chip for every test it's linked to, such as **Midterm test** or **Final Exam**.
+Finished topics show a green tick.
+
+A topic without a **Revise by** date is due on the day of the next test it's linked to. Once all of
+its tests have passed, it keeps the date of the last one. The topic's details mark a date found
+this way **(from linked test)**. To do, the Dashboard's deadlines and the **Due date** sort all use
+it.
 
 Tap the filter button at the top of the list to show only one **Subject** (shared with To do, Tasks
 and Quizzes), or to **Sort by** something other than subject: **Progress** (least done first),
-**Topic #**, or **Due date** (topics without a revise-by date last). These show one list without
+**Topic #**, or **Due date** (topics with no revise-by date and no linked test last). These show one list without
 subject headings.
 
 Open a topic and drag its progress as you revise. At 100% it's done. Deleting a topic shows

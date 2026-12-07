@@ -67,7 +67,7 @@ on a Mac, use the first column; on Windows, Linux and Android, use the second.
 | New quiz | ⌥⌘Q | Ctrl+Alt+Q |
 | New study topic | ⌥⌘S | Ctrl+Alt+S |
 | Go to a screen, in the order of the table above | ⌘1 to ⌘9 | Ctrl+1 to Ctrl+9 |
-| Planner: day, week or month view | ⌃⌘1, ⌃⌘2, ⌃⌘3 | Alt+1, Alt+2, Alt+3 |
+| Planner: day, week, month or list view | ⌃⌘1, ⌃⌘2, ⌃⌘3, ⌃⌘4 | Alt+1, Alt+2, Alt+3, Alt+4 |
 | Planner: today | ⌘T | Ctrl+T |
 | Planner: previous or next | ⌘[ and ⌘] | Ctrl+[ and Ctrl+] |
 | Back | ⌘← | Ctrl+← |

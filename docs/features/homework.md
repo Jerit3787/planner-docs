@@ -21,8 +21,15 @@ belongs to a subject, can have a due date, and has a progress bar you move as yo
 
 Tasks are grouped by when they're due: **Overdue**, **Today**, **Tomorrow**, **This week**,
 **Next week**, **Later** and **No date**, with finished ones under **Completed** at the bottom. Each
-row shows its subject and how long you have left, such as **Today**, **Tomorrow**, **In 3 days** or
-**1 day overdue**. Finished tasks are struck through with a green tick.
+row shows its subject's colour and icon, the module, and how long you have left, such as **Today**,
+**Tomorrow**, **In 3 days** or **1 day overdue**, with its progress underneath. Grouped by subject,
+the rows leave the subject name out, since the heading already says it. Finished tasks show a green
+tick.
+
+Once a task is marked, its row shows the mark and its percentage, such as **18/20 · 90%**: green
+from 75%, your accent colour from 50%, and red below that. The task's details show the same mark,
+and a **Category** line when the task counts towards one of the subject's
+[marks categories](academics.md#marks-and-grades).
 
 ## Filter and sort
 

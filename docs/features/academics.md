@@ -6,7 +6,10 @@ into a semester GPA and a CGPA.
 
 ## Subjects
 
-Open **Subjects** to see this semester's subjects with their codes and credits. Tap one to open it.
+Open **Subjects** to see this semester's subjects with their codes and credits. Each row also shows
+the subject's icon, its section, such as **Sec 02**, how it's graded when that isn't with a letter
+grade, such as **Pass / Fail**, and a grade: the final grade once you've set it, or an estimate from
+the marks so far, shown with a **~**, such as **~A-**. Tap one to open it.
 
 ![Subjects: each subject with its colour, code and credits](../img/phone-subjects.png){ width="240" }
 ![A subject's Details tab: code, section, teacher, credits and grading](../img/phone-subject-detail.png){ width="240" }
@@ -143,6 +146,11 @@ If you have more than one programme and you're exempted from a subject under ano
 transfer credit, mark it from the subject's details with **Exempt to another programme**. The action
 appears only when there is another programme to exempt it to. Exemptions can be edited or removed
 later from that programme's own page.
+
+Open a year or a programme to see it before changing anything; on a wide screen it opens beside the
+list. A programme shows its time zone, the credits it requires, its grading scale and its
+exemptions, with **Edit** and **Delete**. Tap an exemption to edit it, or choose
+**Add exemption**.
 
 ### Grading scales and GPA
 

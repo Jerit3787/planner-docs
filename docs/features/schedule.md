@@ -1,7 +1,8 @@
 # Planner
 
 The **Planner** is your timetable and calendar in one. It shows your classes for the semester,
-together with tasks, tests, events and holidays, by **Day**, **Week** or **Month**.
+together with tasks, tests, events and holidays, by **Day**, **Week** or **Month**, and lists your
+events and holidays under **List**.
 
 ![Month view: week numbers down the side, dots for each day's items, and the selected day's list below](../img/phone-planner-month.png){ width="240" }
 ![Week view: each class as a block in its subject's colour](../img/phone-planner-week.png){ width="240" }
@@ -9,14 +10,19 @@ together with tasks, tests, events and holidays, by **Day**, **Week** or **Month
 
 ## Move around
 
-- Switch between **Day**, **Week** and **Month** at the top.
-- Use the arrows to go back or forward, and **Today** to come back.
+- Switch between **Day**, **Week**, **Month** and **List** at the top.
+- Use the arrows to go back or forward, and **Today** to come back. Tap the month's name to open
+  **Jump to month**: pick a year with the arrows, then a month.
+- Outside the semester, the Planner opens on the semester's first month if it hasn't started yet,
+  or its last month if it has ended, rather than on an empty today.
 - **Month** numbers each teaching week (W1, W2 …) and tints days that fall in a break, revision or
   exam period. Tap a day to list its items underneath, with the period and week, such as
   "Lectures · Week 8".
 - **Week** puts deadlines along the top and classes in the grid. A red line marks the time now. The
   magnifier buttons zoom the hours in and out. The grid also follows your device's text size, so
   larger text stays readable; zoom adds to it rather than replacing it.
+- **List** shows your events and holidays under **Upcoming** and **Past**. Upcoming ones show their
+  notes too. With none yet, it offers **Add an event**.
 - Tap any class or item to open it.
 
 On a tablet in landscape or a large window, the week view shows all seven days at once.

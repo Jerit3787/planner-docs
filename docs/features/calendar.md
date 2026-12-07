@@ -27,7 +27,9 @@ a hackathon weekend.
 3. Add **Notes** if you like. Notes support Markdown, so you can use lists, bold text and links.
 4. Choose **Save**.
 
-Events show in the Planner on their days and along the top of the week view.
+Events show in the Planner on their days, along the top of the week view, and in the Planner's
+**List**. Tap one to see its kind, dates and notes, with **Edit** and **Delete**. Deleting asks
+first, naming the event.
 
 ## Holidays
 
