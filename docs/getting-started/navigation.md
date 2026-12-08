@@ -70,7 +70,12 @@ Planner uses that strip the way Apple's own apps do:
 ![iPhone Duo closed: the Dashboard, with Add, Customize dashboard and Settings under the clock and the four buttons at the foot of the strip beside it](../img/duo-closed-dashboard.png){ width="260" }
 
 Open, iPhone Duo shows the labelled sidebar as on a tablet, and each screen's icon buttons move into
-the strip on the right.
+the strip on the right. When an item is open beside its list, its close button sits in the strip, and
+the list's own buttons go back to the top of the screen. Sheets that fill the screen close from the strip
+too.
+
+Half open, like a book, lists such as **To do** and **Tasks** split exactly at the fold: the list on
+one half, the item you pick on the other.
 
 ## Keyboard shortcuts
 
