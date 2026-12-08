@@ -114,7 +114,8 @@ shows when you last did, on this device.
 ## Account
 
 The top row shows your name. Tap the pencil beside it to change the name Planner greets you by,
-whether you're signed in or a guest.
+whether you're signed in or a guest. Signed in, a new name reaches your other devices the next
+time you open Planner on them.
 
 - **As a guest:** **Create an account to sync** keeps everything you have and starts syncing it.
   **Leave without saving** deletes the guest data on this device after you type **DELETE**.
@@ -157,5 +158,6 @@ Planner tells you when a new version is ready:
 - **Windows and Linux** use **Check for updates**. On Windows and with the AppImage, the update
   installs and Planner restarts. With the `.deb`, **Install and restart** asks for your
   computer's password, then installs the new package and restarts. If the install can't finish,
-  **Download instead** gets you the package to install yourself.
+  **Download instead** gets you the package to install yourself. Each update is checked against
+  two signatures, one of them quantum-resistant, before Planner installs it.
 - **The web app** is always the newest version, so it says **You're up to date**.
