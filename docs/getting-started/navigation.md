@@ -57,6 +57,21 @@ each one. **Nothing selected** shows until you pick a row.
 
 ![An iPad in landscape: the labelled sidebar, the task list, and the selected task's details beside it](../img/ipad-tasks-detail.png)
 
+## On iPhone Duo
+
+Closed, iPhone Duo keeps a strip down the right edge for the camera, the clock and the status icons.
+Planner uses that strip the way Apple's own apps do:
+
+- The four buttons — **Dashboard**, **Planner**, **Coursework** and **Academics** — sit at the foot of
+  the strip instead of along the bottom, with the one you're on highlighted.
+- Each screen's **Back** or close button and its icon buttons, such as **+**, sit in the strip under
+  the clock. Buttons with words, such as **Save**, stay at the top of the screen.
+
+![iPhone Duo closed: the Dashboard, with Add, Customize dashboard and Settings under the clock and the four buttons at the foot of the strip beside it](../img/duo-closed-dashboard.png){ width="260" }
+
+Open, iPhone Duo shows the labelled sidebar as on a tablet, and each screen's icon buttons move into
+the strip on the right.
+
 ## Keyboard shortcuts
 
 With a keyboard attached (a Mac, Windows or Linux computer, an iPad or Android tablet with a
